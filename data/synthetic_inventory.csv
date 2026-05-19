@@ -1,0 +1,1819 @@
+timestamp,item,movement_direction,movement_type,quantity,stock_before,stock_after,reference
+2025-01-01,Battery,OUT,maintenance,1,500,499,CH-1243
+2025-01-01,Coolant,OUT,maintenance,13,500,487,CH-6805
+2025-01-01,Air Filter,OUT,workshop,7,500,493,CH-6272
+2025-01-01,Fuel Pump,IN,purchase,19,500,519,INV-9497
+2025-01-01,Fuel Pump,OUT,maintenance,5,519,514,CH-7014
+2025-01-02,Oil Filter,IN,purchase,25,500,525,INV-1459
+2025-01-02,Oil Filter,OUT,complaint,9,525,516,CH-3514
+2025-01-02,Battery,IN,purchase,43,499,542,INV-9928
+2025-01-02,Battery,OUT,workshop,4,542,538,CH-6218
+2025-01-02,Air Filter,OUT,sale,3,493,490,CH-7468
+2025-01-02,Fuel Pump,OUT,maintenance,10,514,504,CH-4805
+2025-01-03,Air Filter,IN,purchase,40,490,530,INV-1961
+2025-01-03,Air Filter,OUT,maintenance,13,530,517,CH-2175
+2025-01-03,Fuel Pump,IN,purchase,34,504,538,INV-4644
+2025-01-03,Fuel Pump,OUT,complaint,11,538,527,CH-3794
+2025-01-04,Oil Filter,OUT,maintenance,12,516,504,CH-3030
+2025-01-04,Battery,OUT,sale,6,538,532,CH-7977
+2025-01-04,Coolant,OUT,complaint,12,487,475,CH-9622
+2025-01-04,Air Filter,IN,purchase,41,517,558,INV-7420
+2025-01-04,Air Filter,OUT,maintenance,9,558,549,CH-9897
+2025-01-05,Battery,OUT,sale,4,532,528,CH-6924
+2025-01-05,Coolant,IN,purchase,16,475,491,INV-2506
+2025-01-05,Coolant,OUT,workshop,12,491,479,CH-1048
+2025-01-05,Air Filter,IN,purchase,42,549,591,INV-6476
+2025-01-05,Air Filter,OUT,sale,5,591,586,CH-3081
+2025-01-05,Fuel Pump,OUT,maintenance,14,527,513,CH-1874
+2025-01-06,Oil Filter,OUT,complaint,1,504,503,CH-4809
+2025-01-06,Battery,IN,purchase,34,528,562,INV-3204
+2025-01-06,Battery,OUT,maintenance,4,562,558,CH-1580
+2025-01-06,Air Filter,OUT,sale,1,586,585,CH-6235
+2025-01-07,Battery,OUT,workshop,7,558,551,CH-9978
+2025-01-07,Coolant,IN,purchase,16,479,495,INV-6409
+2025-01-07,Coolant,OUT,workshop,12,495,483,CH-2703
+2025-01-07,Fuel Pump,OUT,workshop,6,513,507,CH-5326
+2025-01-08,Oil Filter,IN,purchase,39,503,542,INV-4716
+2025-01-08,Oil Filter,OUT,maintenance,3,542,539,CH-9310
+2025-01-08,Battery,OUT,sale,9,551,542,CH-4028
+2025-01-08,Fuel Pump,OUT,maintenance,8,507,499,CH-8297
+2025-01-09,Oil Filter,OUT,maintenance,11,539,528,CH-2724
+2025-01-09,Battery,OUT,complaint,8,542,534,CH-7253
+2025-01-09,Coolant,OUT,workshop,9,483,474,CH-1630
+2025-01-09,Air Filter,IN,purchase,19,585,604,INV-4966
+2025-01-09,Air Filter,OUT,complaint,13,604,591,CH-6225
+2025-01-10,Oil Filter,OUT,maintenance,9,528,519,CH-6830
+2025-01-10,Battery,OUT,workshop,2,534,532,CH-6069
+2025-01-10,Air Filter,OUT,complaint,3,591,588,CH-5412
+2025-01-10,Fuel Pump,OUT,maintenance,1,499,498,CH-5852
+2025-01-11,Battery,IN,purchase,31,532,563,INV-1226
+2025-01-11,Battery,OUT,complaint,9,563,554,CH-3045
+2025-01-11,Coolant,OUT,workshop,8,474,466,CH-2551
+2025-01-11,Fuel Pump,OUT,complaint,8,498,490,CH-1395
+2025-01-12,Oil Filter,OUT,complaint,13,519,506,CH-5070
+2025-01-12,Battery,OUT,complaint,8,554,546,CH-4170
+2025-01-12,Coolant,OUT,maintenance,9,466,457,CH-4539
+2025-01-12,Air Filter,IN,purchase,35,588,623,INV-8403
+2025-01-12,Air Filter,OUT,sale,14,623,609,CH-3576
+2025-01-12,Fuel Pump,IN,purchase,24,490,514,INV-7516
+2025-01-12,Fuel Pump,OUT,maintenance,3,514,511,CH-4764
+2025-01-13,Oil Filter,IN,purchase,19,506,525,INV-6040
+2025-01-13,Battery,IN,purchase,19,546,565,INV-3283
+2025-01-13,Air Filter,OUT,maintenance,15,609,594,CH-5715
+2025-01-13,Fuel Pump,OUT,complaint,5,511,506,CH-7321
+2025-01-14,Oil Filter,OUT,maintenance,13,525,512,CH-1402
+2025-01-14,Battery,OUT,maintenance,5,565,560,CH-6842
+2025-01-14,Coolant,IN,purchase,43,457,500,INV-8264
+2025-01-14,Coolant,OUT,maintenance,4,500,496,CH-1170
+2025-01-14,Air Filter,OUT,workshop,3,594,591,CH-8756
+2025-01-14,Fuel Pump,OUT,sale,12,506,494,CH-2980
+2025-01-15,Oil Filter,OUT,maintenance,3,512,509,CH-1561
+2025-01-15,Battery,OUT,maintenance,9,560,551,CH-3006
+2025-01-15,Coolant,IN,purchase,42,496,538,INV-4541
+2025-01-15,Coolant,OUT,workshop,1,538,537,CH-6621
+2025-01-15,Fuel Pump,OUT,sale,11,494,483,CH-2077
+2025-01-16,Oil Filter,OUT,maintenance,15,509,494,CH-1770
+2025-01-16,Battery,IN,purchase,50,551,601,INV-7438
+2025-01-16,Coolant,OUT,workshop,8,537,529,CH-9107
+2025-01-16,Air Filter,OUT,workshop,1,591,590,CH-3026
+2025-01-16,Fuel Pump,OUT,complaint,11,483,472,CH-6371
+2025-01-17,Oil Filter,OUT,sale,4,494,490,CH-3397
+2025-01-17,Battery,OUT,workshop,3,601,598,CH-7894
+2025-01-17,Coolant,IN,purchase,38,529,567,INV-8629
+2025-01-17,Coolant,OUT,sale,13,567,554,CH-9172
+2025-01-17,Air Filter,IN,purchase,19,590,609,INV-7328
+2025-01-17,Fuel Pump,OUT,sale,3,472,469,CH-5452
+2025-01-18,Oil Filter,IN,purchase,37,490,527,INV-4250
+2025-01-18,Oil Filter,OUT,maintenance,12,527,515,CH-7889
+2025-01-18,Battery,IN,purchase,33,598,631,INV-9144
+2025-01-18,Coolant,OUT,sale,12,554,542,CH-4572
+2025-01-18,Air Filter,OUT,maintenance,1,609,608,CH-2103
+2025-01-18,Fuel Pump,OUT,complaint,10,469,459,CH-7975
+2025-01-19,Oil Filter,OUT,sale,11,515,504,CH-9053
+2025-01-19,Battery,OUT,complaint,12,631,619,CH-5356
+2025-01-19,Coolant,OUT,sale,1,542,541,CH-8369
+2025-01-19,Air Filter,OUT,maintenance,2,608,606,CH-7714
+2025-01-19,Fuel Pump,IN,purchase,29,459,488,INV-4095
+2025-01-20,Battery,OUT,sale,8,619,611,CH-8560
+2025-01-20,Coolant,IN,purchase,22,541,563,INV-7309
+2025-01-20,Air Filter,OUT,maintenance,3,606,603,CH-1973
+2025-01-20,Fuel Pump,OUT,complaint,2,488,486,CH-4211
+2025-01-21,Oil Filter,IN,purchase,18,504,522,INV-1877
+2025-01-21,Oil Filter,OUT,workshop,9,522,513,CH-2710
+2025-01-21,Battery,OUT,workshop,6,611,605,CH-8197
+2025-01-21,Coolant,OUT,complaint,11,563,552,CH-9548
+2025-01-21,Fuel Pump,OUT,maintenance,15,486,471,CH-2511
+2025-01-22,Oil Filter,OUT,complaint,10,513,503,CH-5608
+2025-01-22,Battery,IN,purchase,18,605,623,INV-9269
+2025-01-22,Coolant,IN,purchase,46,552,598,INV-3454
+2025-01-22,Coolant,OUT,complaint,4,598,594,CH-9746
+2025-01-22,Air Filter,OUT,complaint,2,603,601,CH-9085
+2025-01-23,Oil Filter,IN,purchase,15,503,518,INV-5921
+2025-01-23,Oil Filter,OUT,complaint,11,518,507,CH-2651
+2025-01-23,Battery,OUT,maintenance,6,623,617,CH-9768
+2025-01-23,Air Filter,OUT,workshop,1,601,600,CH-1664
+2025-01-23,Fuel Pump,OUT,sale,8,471,463,CH-5597
+2025-01-24,Oil Filter,OUT,workshop,4,507,503,CH-3359
+2025-01-24,Coolant,OUT,maintenance,5,594,589,CH-3032
+2025-01-24,Fuel Pump,IN,purchase,25,463,488,INV-3196
+2025-01-24,Fuel Pump,OUT,sale,1,488,487,CH-5939
+2025-01-25,Oil Filter,OUT,sale,1,503,502,CH-1393
+2025-01-25,Battery,IN,purchase,33,617,650,INV-8720
+2025-01-25,Battery,OUT,workshop,14,650,636,CH-6118
+2025-01-25,Coolant,IN,purchase,32,589,621,INV-2397
+2025-01-25,Air Filter,OUT,maintenance,10,600,590,CH-7605
+2025-01-25,Fuel Pump,OUT,workshop,12,487,475,CH-7675
+2025-01-26,Battery,OUT,maintenance,2,636,634,CH-5146
+2025-01-26,Coolant,OUT,complaint,11,621,610,CH-6722
+2025-01-27,Oil Filter,OUT,sale,11,502,491,CH-3346
+2025-01-27,Battery,OUT,maintenance,3,634,631,CH-8623
+2025-01-27,Coolant,OUT,maintenance,12,610,598,CH-3818
+2025-01-27,Air Filter,IN,purchase,33,590,623,INV-5103
+2025-01-27,Air Filter,OUT,complaint,10,623,613,CH-1017
+2025-01-27,Fuel Pump,IN,purchase,18,475,493,INV-6631
+2025-01-28,Battery,IN,purchase,12,631,643,INV-2499
+2025-01-28,Battery,OUT,maintenance,8,643,635,CH-9362
+2025-01-28,Air Filter,IN,purchase,50,613,663,INV-7620
+2025-01-28,Air Filter,OUT,complaint,11,663,652,CH-2585
+2025-01-28,Fuel Pump,IN,purchase,35,493,528,INV-6454
+2025-01-29,Oil Filter,OUT,sale,3,491,488,CH-5811
+2025-01-29,Battery,IN,purchase,49,635,684,INV-2128
+2025-01-29,Battery,OUT,workshop,13,684,671,CH-4112
+2025-01-29,Coolant,IN,purchase,30,598,628,INV-9197
+2025-01-29,Coolant,OUT,sale,3,628,625,CH-8743
+2025-01-29,Air Filter,IN,purchase,31,652,683,INV-2842
+2025-01-29,Air Filter,OUT,workshop,12,683,671,CH-5305
+2025-01-29,Fuel Pump,IN,purchase,43,528,571,INV-7919
+2025-01-30,Oil Filter,OUT,complaint,6,488,482,CH-8957
+2025-01-30,Battery,IN,purchase,12,671,683,INV-1863
+2025-01-30,Battery,OUT,maintenance,10,683,673,CH-1076
+2025-01-30,Coolant,IN,purchase,33,625,658,INV-6211
+2025-01-30,Air Filter,OUT,maintenance,12,671,659,CH-6263
+2025-01-31,Battery,OUT,maintenance,5,673,668,CH-1053
+2025-01-31,Coolant,IN,purchase,47,658,705,INV-3575
+2025-01-31,Air Filter,OUT,maintenance,15,659,644,CH-7863
+2025-01-31,Fuel Pump,OUT,complaint,4,571,567,CH-6889
+2025-02-01,Oil Filter,OUT,workshop,6,482,476,CH-7594
+2025-02-01,Battery,IN,purchase,43,668,711,INV-4472
+2025-02-01,Battery,OUT,maintenance,4,711,707,CH-1355
+2025-02-01,Coolant,OUT,complaint,2,705,703,CH-7119
+2025-02-01,Fuel Pump,OUT,maintenance,8,567,559,CH-8443
+2025-02-02,Oil Filter,OUT,complaint,12,476,464,CH-3553
+2025-02-02,Battery,IN,purchase,28,707,735,INV-4106
+2025-02-02,Coolant,OUT,maintenance,9,703,694,CH-5507
+2025-02-02,Air Filter,OUT,maintenance,13,644,631,CH-4401
+2025-02-02,Fuel Pump,IN,purchase,44,559,603,INV-8639
+2025-02-03,Oil Filter,IN,purchase,23,464,487,INV-2540
+2025-02-03,Oil Filter,OUT,workshop,10,487,477,CH-9845
+2025-02-03,Coolant,OUT,sale,7,694,687,CH-3194
+2025-02-03,Air Filter,IN,purchase,34,631,665,INV-8735
+2025-02-03,Air Filter,OUT,sale,14,665,651,CH-8937
+2025-02-03,Fuel Pump,OUT,workshop,15,603,588,CH-4531
+2025-02-04,Oil Filter,OUT,maintenance,1,477,476,CH-7480
+2025-02-04,Battery,OUT,workshop,14,735,721,CH-6654
+2025-02-04,Coolant,IN,purchase,40,687,727,INV-7766
+2025-02-04,Coolant,OUT,maintenance,9,727,718,CH-3547
+2025-02-04,Fuel Pump,IN,purchase,47,588,635,INV-5060
+2025-02-04,Fuel Pump,OUT,workshop,8,635,627,CH-6633
+2025-02-05,Oil Filter,IN,purchase,18,476,494,INV-8301
+2025-02-05,Oil Filter,OUT,complaint,8,494,486,CH-3857
+2025-02-05,Battery,OUT,sale,2,721,719,CH-8953
+2025-02-05,Air Filter,IN,purchase,20,651,671,INV-4568
+2025-02-05,Air Filter,OUT,sale,13,671,658,CH-9278
+2025-02-05,Fuel Pump,OUT,complaint,3,627,624,CH-7377
+2025-02-06,Coolant,OUT,maintenance,1,718,717,CH-7294
+2025-02-06,Air Filter,OUT,complaint,13,658,645,CH-6558
+2025-02-06,Fuel Pump,OUT,maintenance,6,624,618,CH-6248
+2025-02-07,Oil Filter,OUT,maintenance,10,486,476,CH-5312
+2025-02-07,Battery,IN,purchase,25,719,744,INV-8033
+2025-02-07,Battery,OUT,sale,9,744,735,CH-3538
+2025-02-07,Coolant,OUT,sale,15,717,702,CH-5158
+2025-02-07,Fuel Pump,OUT,sale,5,618,613,CH-1362
+2025-02-08,Battery,OUT,maintenance,13,735,722,CH-7232
+2025-02-08,Coolant,OUT,sale,1,702,701,CH-5398
+2025-02-08,Air Filter,OUT,workshop,12,645,633,CH-9031
+2025-02-08,Fuel Pump,IN,purchase,34,613,647,INV-6186
+2025-02-08,Fuel Pump,OUT,maintenance,1,647,646,CH-7987
+2025-02-09,Oil Filter,OUT,maintenance,4,476,472,CH-2355
+2025-02-09,Battery,IN,purchase,38,722,760,INV-3623
+2025-02-09,Coolant,IN,purchase,33,701,734,INV-8424
+2025-02-09,Coolant,OUT,workshop,14,734,720,CH-6882
+2025-02-09,Air Filter,OUT,sale,7,633,626,CH-6173
+2025-02-10,Oil Filter,OUT,complaint,11,472,461,CH-9554
+2025-02-10,Battery,OUT,complaint,2,760,758,CH-9801
+2025-02-10,Coolant,IN,purchase,47,720,767,INV-3302
+2025-02-10,Coolant,OUT,workshop,10,767,757,CH-2288
+2025-02-10,Air Filter,OUT,maintenance,13,626,613,CH-4387
+2025-02-10,Fuel Pump,IN,purchase,46,646,692,INV-7915
+2025-02-11,Oil Filter,OUT,workshop,6,461,455,CH-6099
+2025-02-11,Battery,OUT,maintenance,10,758,748,CH-6908
+2025-02-11,Coolant,OUT,complaint,9,757,748,CH-3689
+2025-02-11,Air Filter,OUT,maintenance,13,613,600,CH-9293
+2025-02-11,Fuel Pump,IN,purchase,35,692,727,INV-2744
+2025-02-12,Oil Filter,IN,purchase,43,455,498,INV-7632
+2025-02-12,Oil Filter,OUT,maintenance,2,498,496,CH-2980
+2025-02-12,Battery,OUT,complaint,4,748,744,CH-2732
+2025-02-12,Coolant,OUT,maintenance,12,748,736,CH-1621
+2025-02-12,Air Filter,OUT,maintenance,15,600,585,CH-4176
+2025-02-12,Fuel Pump,IN,purchase,45,727,772,INV-4568
+2025-02-13,Oil Filter,OUT,sale,14,496,482,CH-4016
+2025-02-13,Battery,OUT,workshop,10,744,734,CH-9500
+2025-02-13,Coolant,OUT,complaint,7,736,729,CH-9853
+2025-02-13,Fuel Pump,OUT,workshop,13,772,759,CH-9309
+2025-02-14,Oil Filter,OUT,sale,9,482,473,CH-5833
+2025-02-14,Battery,OUT,workshop,4,734,730,CH-5977
+2025-02-14,Coolant,IN,purchase,35,729,764,INV-3301
+2025-02-14,Coolant,OUT,sale,1,764,763,CH-2903
+2025-02-14,Air Filter,IN,purchase,14,585,599,INV-8616
+2025-02-14,Air Filter,OUT,complaint,6,599,593,CH-8423
+2025-02-14,Fuel Pump,IN,purchase,44,759,803,INV-6830
+2025-02-14,Fuel Pump,OUT,workshop,2,803,801,CH-9321
+2025-02-15,Oil Filter,OUT,sale,1,473,472,CH-6312
+2025-02-15,Battery,IN,purchase,49,730,779,INV-1290
+2025-02-15,Battery,OUT,maintenance,10,779,769,CH-6989
+2025-02-15,Air Filter,IN,purchase,38,593,631,INV-7616
+2025-02-15,Air Filter,OUT,workshop,12,631,619,CH-2363
+2025-02-16,Oil Filter,OUT,sale,1,472,471,CH-9242
+2025-02-16,Battery,OUT,maintenance,5,769,764,CH-7663
+2025-02-16,Coolant,OUT,complaint,5,763,758,CH-4588
+2025-02-16,Air Filter,IN,purchase,24,619,643,INV-4263
+2025-02-17,Oil Filter,OUT,maintenance,15,471,456,CH-3616
+2025-02-17,Battery,OUT,maintenance,10,764,754,CH-6756
+2025-02-17,Coolant,OUT,sale,12,758,746,CH-1065
+2025-02-17,Air Filter,OUT,workshop,7,643,636,CH-1600
+2025-02-17,Fuel Pump,OUT,maintenance,9,801,792,CH-4894
+2025-02-18,Battery,OUT,workshop,2,754,752,CH-7189
+2025-02-18,Coolant,OUT,maintenance,5,746,741,CH-8687
+2025-02-18,Air Filter,OUT,sale,5,636,631,CH-4350
+2025-02-18,Fuel Pump,OUT,workshop,12,792,780,CH-1224
+2025-02-19,Oil Filter,OUT,maintenance,10,456,446,CH-7637
+2025-02-19,Coolant,IN,purchase,45,741,786,INV-6603
+2025-02-19,Fuel Pump,OUT,complaint,14,780,766,CH-7442
+2025-02-20,Oil Filter,IN,purchase,42,446,488,INV-7326
+2025-02-20,Battery,OUT,complaint,2,752,750,CH-2243
+2025-02-20,Coolant,OUT,complaint,11,786,775,CH-6353
+2025-02-20,Fuel Pump,IN,purchase,20,766,786,INV-2588
+2025-02-21,Battery,OUT,maintenance,14,750,736,CH-6013
+2025-02-21,Coolant,IN,purchase,14,775,789,INV-2267
+2025-02-21,Coolant,OUT,sale,5,789,784,CH-4714
+2025-02-21,Air Filter,OUT,workshop,10,631,621,CH-4169
+2025-02-21,Fuel Pump,IN,purchase,38,786,824,INV-8398
+2025-02-21,Fuel Pump,OUT,sale,1,824,823,CH-1151
+2025-02-22,Oil Filter,OUT,workshop,2,488,486,CH-2364
+2025-02-22,Battery,OUT,maintenance,15,736,721,CH-7682
+2025-02-22,Coolant,OUT,complaint,10,784,774,CH-4541
+2025-02-22,Fuel Pump,OUT,workshop,6,823,817,CH-4682
+2025-02-23,Oil Filter,OUT,workshop,13,486,473,CH-6127
+2025-02-23,Battery,IN,purchase,31,721,752,INV-4590
+2025-02-23,Coolant,OUT,maintenance,4,774,770,CH-9891
+2025-02-23,Air Filter,OUT,complaint,7,621,614,CH-8247
+2025-02-24,Battery,OUT,workshop,11,752,741,CH-6062
+2025-02-24,Coolant,OUT,maintenance,11,770,759,CH-5823
+2025-02-24,Air Filter,OUT,sale,8,614,606,CH-6597
+2025-02-24,Fuel Pump,IN,purchase,42,817,859,INV-2664
+2025-02-25,Oil Filter,OUT,sale,5,473,468,CH-9783
+2025-02-25,Coolant,IN,purchase,21,759,780,INV-5705
+2025-02-25,Air Filter,OUT,complaint,10,606,596,CH-9452
+2025-02-25,Fuel Pump,OUT,complaint,10,859,849,CH-5857
+2025-02-26,Oil Filter,IN,purchase,20,468,488,INV-9535
+2025-02-26,Oil Filter,OUT,complaint,7,488,481,CH-7891
+2025-02-26,Battery,OUT,complaint,3,741,738,CH-7274
+2025-02-26,Coolant,IN,purchase,43,780,823,INV-8560
+2025-02-26,Coolant,OUT,maintenance,13,823,810,CH-5513
+2025-02-26,Air Filter,IN,purchase,38,596,634,INV-8749
+2025-02-26,Fuel Pump,OUT,workshop,2,849,847,CH-1453
+2025-02-27,Battery,OUT,maintenance,6,738,732,CH-4322
+2025-02-27,Coolant,OUT,sale,4,810,806,CH-4255
+2025-02-27,Air Filter,OUT,maintenance,7,634,627,CH-7178
+2025-02-27,Fuel Pump,OUT,complaint,15,847,832,CH-5933
+2025-02-28,Oil Filter,OUT,complaint,9,481,472,CH-1005
+2025-02-28,Battery,IN,purchase,27,732,759,INV-3100
+2025-02-28,Battery,OUT,workshop,5,759,754,CH-7775
+2025-02-28,Coolant,OUT,complaint,7,806,799,CH-9394
+2025-02-28,Air Filter,OUT,workshop,10,627,617,CH-9978
+2025-02-28,Fuel Pump,IN,purchase,32,832,864,INV-5190
+2025-02-28,Fuel Pump,OUT,sale,3,864,861,CH-3432
+2025-03-01,Oil Filter,OUT,maintenance,3,472,469,CH-8852
+2025-03-01,Battery,IN,purchase,18,754,772,INV-8918
+2025-03-01,Battery,OUT,maintenance,4,772,768,CH-1737
+2025-03-01,Coolant,IN,purchase,31,799,830,INV-6858
+2025-03-01,Air Filter,IN,purchase,13,617,630,INV-2763
+2025-03-01,Air Filter,OUT,complaint,4,630,626,CH-8192
+2025-03-02,Oil Filter,IN,purchase,42,469,511,INV-4796
+2025-03-02,Oil Filter,OUT,sale,10,511,501,CH-3098
+2025-03-02,Battery,OUT,sale,10,768,758,CH-9220
+2025-03-02,Coolant,IN,purchase,37,830,867,INV-1677
+2025-03-02,Coolant,OUT,maintenance,6,867,861,CH-4961
+2025-03-02,Air Filter,IN,purchase,35,626,661,INV-8504
+2025-03-02,Air Filter,OUT,sale,8,661,653,CH-6266
+2025-03-02,Fuel Pump,IN,purchase,32,861,893,INV-3371
+2025-03-03,Battery,IN,purchase,10,758,768,INV-1166
+2025-03-03,Battery,OUT,workshop,12,768,756,CH-9025
+2025-03-03,Coolant,OUT,maintenance,15,861,846,CH-4379
+2025-03-03,Air Filter,OUT,sale,14,653,639,CH-4360
+2025-03-03,Fuel Pump,OUT,workshop,15,893,878,CH-6265
+2025-03-04,Oil Filter,IN,purchase,27,501,528,INV-2123
+2025-03-04,Battery,IN,purchase,35,756,791,INV-5385
+2025-03-04,Battery,OUT,sale,6,791,785,CH-4150
+2025-03-04,Coolant,OUT,maintenance,6,846,840,CH-8197
+2025-03-04,Air Filter,OUT,workshop,14,639,625,CH-7096
+2025-03-04,Fuel Pump,IN,purchase,12,878,890,INV-1067
+2025-03-05,Battery,IN,purchase,48,785,833,INV-3315
+2025-03-05,Battery,OUT,maintenance,7,833,826,CH-6237
+2025-03-05,Coolant,IN,purchase,16,840,856,INV-8151
+2025-03-05,Coolant,OUT,maintenance,14,856,842,CH-3012
+2025-03-05,Air Filter,IN,purchase,45,625,670,INV-9008
+2025-03-05,Air Filter,OUT,sale,3,670,667,CH-9298
+2025-03-05,Fuel Pump,OUT,maintenance,3,890,887,CH-7002
+2025-03-06,Battery,OUT,complaint,3,826,823,CH-4744
+2025-03-06,Coolant,IN,purchase,34,842,876,INV-9995
+2025-03-06,Air Filter,IN,purchase,15,667,682,INV-9128
+2025-03-06,Fuel Pump,OUT,complaint,14,887,873,CH-8506
+2025-03-07,Oil Filter,OUT,sale,1,528,527,CH-2634
+2025-03-07,Battery,IN,purchase,24,823,847,INV-3778
+2025-03-07,Battery,OUT,complaint,9,847,838,CH-5726
+2025-03-07,Air Filter,IN,purchase,50,682,732,INV-6173
+2025-03-07,Air Filter,OUT,complaint,15,732,717,CH-2393
+2025-03-07,Fuel Pump,OUT,maintenance,9,873,864,CH-2081
+2025-03-08,Oil Filter,IN,purchase,42,527,569,INV-1296
+2025-03-08,Oil Filter,OUT,maintenance,1,569,568,CH-9092
+2025-03-08,Battery,OUT,workshop,9,838,829,CH-3459
+2025-03-08,Air Filter,OUT,maintenance,5,717,712,CH-2153
+2025-03-09,Oil Filter,OUT,maintenance,9,568,559,CH-2005
+2025-03-09,Battery,OUT,workshop,15,829,814,CH-7039
+2025-03-09,Air Filter,OUT,maintenance,9,712,703,CH-3348
+2025-03-09,Fuel Pump,OUT,complaint,13,864,851,CH-3651
+2025-03-10,Oil Filter,OUT,workshop,4,559,555,CH-7867
+2025-03-10,Coolant,OUT,sale,12,876,864,CH-9151
+2025-03-10,Air Filter,IN,purchase,23,703,726,INV-1965
+2025-03-10,Air Filter,OUT,maintenance,9,726,717,CH-2147
+2025-03-10,Fuel Pump,OUT,workshop,3,851,848,CH-9627
+2025-03-11,Oil Filter,OUT,maintenance,3,555,552,CH-8984
+2025-03-11,Battery,OUT,workshop,7,814,807,CH-2338
+2025-03-11,Coolant,OUT,sale,3,864,861,CH-2908
+2025-03-11,Fuel Pump,IN,purchase,45,848,893,INV-7809
+2025-03-11,Fuel Pump,OUT,maintenance,7,893,886,CH-3229
+2025-03-12,Oil Filter,IN,purchase,19,552,571,INV-1998
+2025-03-12,Oil Filter,OUT,workshop,7,571,564,CH-6866
+2025-03-12,Battery,OUT,sale,13,807,794,CH-5462
+2025-03-12,Air Filter,IN,purchase,21,717,738,INV-2667
+2025-03-12,Air Filter,OUT,complaint,7,738,731,CH-1037
+2025-03-12,Fuel Pump,OUT,complaint,4,886,882,CH-8233
+2025-03-13,Battery,IN,purchase,37,794,831,INV-2644
+2025-03-13,Coolant,IN,purchase,17,861,878,INV-2299
+2025-03-13,Coolant,OUT,sale,5,878,873,CH-4821
+2025-03-13,Air Filter,OUT,workshop,13,731,718,CH-4868
+2025-03-13,Fuel Pump,OUT,complaint,11,882,871,CH-2330
+2025-03-14,Oil Filter,OUT,workshop,14,564,550,CH-1318
+2025-03-14,Battery,OUT,complaint,12,831,819,CH-3224
+2025-03-14,Air Filter,OUT,complaint,12,718,706,CH-9823
+2025-03-15,Oil Filter,OUT,maintenance,9,550,541,CH-3085
+2025-03-15,Battery,OUT,maintenance,2,819,817,CH-5100
+2025-03-15,Coolant,OUT,workshop,10,873,863,CH-3879
+2025-03-15,Air Filter,OUT,complaint,11,706,695,CH-4915
+2025-03-15,Fuel Pump,IN,purchase,25,871,896,INV-7714
+2025-03-15,Fuel Pump,OUT,workshop,1,896,895,CH-3418
+2025-03-16,Oil Filter,OUT,sale,2,541,539,CH-6320
+2025-03-16,Coolant,OUT,maintenance,13,863,850,CH-8314
+2025-03-16,Air Filter,OUT,maintenance,8,695,687,CH-3630
+2025-03-16,Fuel Pump,OUT,workshop,3,895,892,CH-5025
+2025-03-17,Battery,IN,purchase,49,817,866,INV-2839
+2025-03-17,Coolant,OUT,complaint,8,850,842,CH-2848
+2025-03-17,Air Filter,OUT,maintenance,4,687,683,CH-7176
+2025-03-18,Oil Filter,IN,purchase,40,539,579,INV-2376
+2025-03-18,Battery,IN,purchase,41,866,907,INV-6335
+2025-03-18,Battery,OUT,sale,15,907,892,CH-2072
+2025-03-18,Air Filter,IN,purchase,49,683,732,INV-2317
+2025-03-18,Fuel Pump,OUT,complaint,15,892,877,CH-6697
+2025-03-19,Oil Filter,IN,purchase,17,579,596,INV-6276
+2025-03-19,Battery,IN,purchase,11,892,903,INV-7919
+2025-03-19,Coolant,IN,purchase,47,842,889,INV-9015
+2025-03-19,Air Filter,IN,purchase,47,732,779,INV-7723
+2025-03-20,Oil Filter,OUT,sale,3,596,593,CH-6556
+2025-03-20,Battery,IN,purchase,19,903,922,INV-6435
+2025-03-20,Battery,OUT,complaint,15,922,907,CH-7221
+2025-03-20,Coolant,OUT,maintenance,4,889,885,CH-1991
+2025-03-20,Air Filter,IN,purchase,23,779,802,INV-3180
+2025-03-20,Air Filter,OUT,sale,7,802,795,CH-7018
+2025-03-20,Fuel Pump,OUT,workshop,5,877,872,CH-9272
+2025-03-21,Oil Filter,IN,purchase,25,593,618,INV-8333
+2025-03-21,Oil Filter,OUT,workshop,2,618,616,CH-4726
+2025-03-21,Battery,OUT,maintenance,9,907,898,CH-2309
+2025-03-21,Coolant,OUT,workshop,8,885,877,CH-3693
+2025-03-21,Air Filter,OUT,workshop,5,795,790,CH-4108
+2025-03-21,Fuel Pump,OUT,maintenance,15,872,857,CH-1167
+2025-03-22,Oil Filter,OUT,workshop,12,616,604,CH-2917
+2025-03-22,Battery,OUT,complaint,7,898,891,CH-3510
+2025-03-22,Coolant,IN,purchase,39,877,916,INV-2960
+2025-03-22,Coolant,OUT,workshop,13,916,903,CH-9470
+2025-03-22,Air Filter,IN,purchase,30,790,820,INV-6733
+2025-03-22,Air Filter,OUT,complaint,15,820,805,CH-6247
+2025-03-23,Oil Filter,OUT,complaint,11,604,593,CH-3845
+2025-03-23,Battery,OUT,workshop,6,891,885,CH-9211
+2025-03-23,Coolant,IN,purchase,49,903,952,INV-5654
+2025-03-23,Coolant,OUT,complaint,7,952,945,CH-2019
+2025-03-23,Air Filter,IN,purchase,48,805,853,INV-7092
+2025-03-23,Fuel Pump,OUT,sale,13,857,844,CH-1575
+2025-03-24,Oil Filter,IN,purchase,29,593,622,INV-6131
+2025-03-24,Battery,IN,purchase,41,885,926,INV-6971
+2025-03-24,Battery,OUT,maintenance,3,926,923,CH-8254
+2025-03-24,Air Filter,IN,purchase,35,853,888,INV-3899
+2025-03-24,Air Filter,OUT,workshop,2,888,886,CH-5705
+2025-03-25,Battery,IN,purchase,29,923,952,INV-2615
+2025-03-25,Coolant,OUT,workshop,15,945,930,CH-8632
+2025-03-26,Oil Filter,OUT,sale,11,622,611,CH-2653
+2025-03-26,Battery,OUT,workshop,12,952,940,CH-5610
+2025-03-26,Coolant,IN,purchase,12,930,942,INV-4940
+2025-03-26,Fuel Pump,OUT,sale,15,844,829,CH-9954
+2025-03-27,Oil Filter,OUT,sale,9,611,602,CH-6653
+2025-03-27,Battery,OUT,sale,12,940,928,CH-7817
+2025-03-27,Coolant,IN,purchase,36,942,978,INV-6955
+2025-03-27,Coolant,OUT,sale,8,978,970,CH-9309
+2025-03-27,Fuel Pump,IN,purchase,36,829,865,INV-9041
+2025-03-28,Oil Filter,OUT,sale,9,602,593,CH-6344
+2025-03-28,Battery,OUT,sale,1,928,927,CH-5767
+2025-03-28,Coolant,OUT,workshop,12,970,958,CH-7887
+2025-03-28,Air Filter,OUT,workshop,8,886,878,CH-2653
+2025-03-28,Fuel Pump,OUT,complaint,15,865,850,CH-4630
+2025-03-29,Oil Filter,OUT,workshop,13,593,580,CH-7620
+2025-03-29,Battery,OUT,workshop,3,927,924,CH-3752
+2025-03-29,Coolant,IN,purchase,16,958,974,INV-5786
+2025-03-29,Coolant,OUT,sale,8,974,966,CH-2176
+2025-03-29,Air Filter,IN,purchase,20,878,898,INV-2746
+2025-03-29,Air Filter,OUT,maintenance,3,898,895,CH-3415
+2025-03-29,Fuel Pump,OUT,complaint,5,850,845,CH-6864
+2025-03-30,Oil Filter,OUT,workshop,7,580,573,CH-8099
+2025-03-30,Battery,IN,purchase,13,924,937,INV-4647
+2025-03-30,Battery,OUT,maintenance,6,937,931,CH-1895
+2025-03-30,Coolant,OUT,maintenance,13,966,953,CH-6041
+2025-03-30,Fuel Pump,OUT,sale,6,845,839,CH-6557
+2025-03-31,Oil Filter,IN,purchase,42,573,615,INV-2443
+2025-03-31,Battery,OUT,workshop,3,931,928,CH-7183
+2025-03-31,Coolant,IN,purchase,33,953,986,INV-3714
+2025-03-31,Coolant,OUT,workshop,9,986,977,CH-5424
+2025-03-31,Air Filter,IN,purchase,35,895,930,INV-2151
+2025-03-31,Air Filter,OUT,complaint,14,930,916,CH-8682
+2025-03-31,Fuel Pump,IN,purchase,47,839,886,INV-5580
+2025-03-31,Fuel Pump,OUT,workshop,11,886,875,CH-4711
+2025-04-01,Oil Filter,OUT,sale,2,615,613,CH-6803
+2025-04-01,Battery,OUT,sale,8,928,920,CH-1727
+2025-04-01,Air Filter,IN,purchase,47,916,963,INV-7297
+2025-04-01,Air Filter,OUT,workshop,10,963,953,CH-2661
+2025-04-01,Fuel Pump,IN,purchase,17,875,892,INV-5691
+2025-04-01,Fuel Pump,OUT,complaint,15,892,877,CH-6868
+2025-04-02,Coolant,OUT,complaint,3,977,974,CH-4883
+2025-04-02,Air Filter,OUT,maintenance,7,953,946,CH-8831
+2025-04-03,Oil Filter,OUT,complaint,11,613,602,CH-5591
+2025-04-03,Battery,OUT,complaint,15,920,905,CH-1372
+2025-04-03,Air Filter,IN,purchase,35,946,981,INV-2031
+2025-04-03,Air Filter,OUT,sale,4,981,977,CH-9995
+2025-04-03,Fuel Pump,OUT,workshop,5,877,872,CH-8674
+2025-04-04,Battery,OUT,maintenance,13,905,892,CH-2539
+2025-04-04,Coolant,IN,purchase,48,974,1022,INV-1713
+2025-04-04,Coolant,OUT,maintenance,8,1022,1014,CH-6444
+2025-04-04,Fuel Pump,IN,purchase,41,872,913,INV-9427
+2025-04-04,Fuel Pump,OUT,workshop,11,913,902,CH-4180
+2025-04-05,Battery,OUT,complaint,1,892,891,CH-3555
+2025-04-05,Air Filter,IN,purchase,13,977,990,INV-9910
+2025-04-05,Air Filter,OUT,maintenance,1,990,989,CH-5191
+2025-04-06,Oil Filter,IN,purchase,23,602,625,INV-7539
+2025-04-06,Oil Filter,OUT,sale,12,625,613,CH-8259
+2025-04-06,Battery,OUT,complaint,3,891,888,CH-3450
+2025-04-06,Coolant,OUT,maintenance,6,1014,1008,CH-9370
+2025-04-06,Air Filter,IN,purchase,46,989,1035,INV-1092
+2025-04-06,Air Filter,OUT,maintenance,9,1035,1026,CH-1764
+2025-04-07,Coolant,OUT,maintenance,11,1008,997,CH-7458
+2025-04-07,Air Filter,OUT,workshop,12,1026,1014,CH-9546
+2025-04-07,Fuel Pump,IN,purchase,46,902,948,INV-7261
+2025-04-07,Fuel Pump,OUT,maintenance,13,948,935,CH-8009
+2025-04-08,Oil Filter,IN,purchase,40,613,653,INV-3474
+2025-04-08,Oil Filter,OUT,maintenance,13,653,640,CH-8507
+2025-04-08,Battery,OUT,workshop,2,888,886,CH-3117
+2025-04-08,Coolant,OUT,maintenance,12,997,985,CH-4042
+2025-04-08,Fuel Pump,OUT,workshop,11,935,924,CH-5200
+2025-04-09,Oil Filter,OUT,sale,11,640,629,CH-5385
+2025-04-09,Battery,OUT,maintenance,14,886,872,CH-7590
+2025-04-09,Coolant,OUT,workshop,12,985,973,CH-2946
+2025-04-09,Air Filter,IN,purchase,38,1014,1052,INV-4370
+2025-04-09,Air Filter,OUT,maintenance,4,1052,1048,CH-6510
+2025-04-09,Fuel Pump,OUT,sale,4,924,920,CH-5931
+2025-04-10,Oil Filter,IN,purchase,36,629,665,INV-3510
+2025-04-10,Oil Filter,OUT,workshop,10,665,655,CH-6022
+2025-04-10,Coolant,IN,purchase,15,973,988,INV-5555
+2025-04-10,Coolant,OUT,sale,2,988,986,CH-1719
+2025-04-10,Air Filter,OUT,maintenance,11,1048,1037,CH-3975
+2025-04-10,Fuel Pump,IN,purchase,27,920,947,INV-8208
+2025-04-10,Fuel Pump,OUT,workshop,12,947,935,CH-8721
+2025-04-11,Oil Filter,OUT,workshop,12,655,643,CH-7750
+2025-04-11,Battery,OUT,maintenance,5,872,867,CH-1335
+2025-04-11,Coolant,IN,purchase,36,986,1022,INV-9494
+2025-04-11,Coolant,OUT,complaint,2,1022,1020,CH-7997
+2025-04-11,Fuel Pump,OUT,complaint,11,935,924,CH-1983
+2025-04-12,Oil Filter,IN,purchase,21,643,664,INV-7382
+2025-04-12,Oil Filter,OUT,maintenance,15,664,649,CH-6463
+2025-04-12,Battery,IN,purchase,46,867,913,INV-5933
+2025-04-12,Battery,OUT,workshop,14,913,899,CH-7872
+2025-04-12,Coolant,IN,purchase,34,1020,1054,INV-7192
+2025-04-12,Coolant,OUT,sale,5,1054,1049,CH-5114
+2025-04-12,Air Filter,IN,purchase,43,1037,1080,INV-4614
+2025-04-12,Air Filter,OUT,maintenance,1,1080,1079,CH-3347
+2025-04-12,Fuel Pump,OUT,workshop,2,924,922,CH-9076
+2025-04-13,Oil Filter,OUT,maintenance,15,649,634,CH-2469
+2025-04-13,Battery,OUT,complaint,7,899,892,CH-1806
+2025-04-13,Coolant,OUT,complaint,11,1049,1038,CH-1635
+2025-04-13,Fuel Pump,OUT,maintenance,4,922,918,CH-5094
+2025-04-14,Battery,OUT,workshop,6,892,886,CH-9101
+2025-04-14,Coolant,IN,purchase,47,1038,1085,INV-7049
+2025-04-14,Coolant,OUT,complaint,3,1085,1082,CH-5443
+2025-04-14,Fuel Pump,OUT,workshop,15,918,903,CH-3031
+2025-04-15,Oil Filter,OUT,sale,15,634,619,CH-7584
+2025-04-15,Battery,OUT,complaint,13,886,873,CH-6434
+2025-04-15,Coolant,IN,purchase,13,1082,1095,INV-9686
+2025-04-15,Fuel Pump,IN,purchase,18,903,921,INV-9034
+2025-04-15,Fuel Pump,OUT,maintenance,13,921,908,CH-3707
+2025-04-16,Oil Filter,OUT,sale,7,619,612,CH-6994
+2025-04-16,Battery,IN,purchase,12,873,885,INV-8580
+2025-04-16,Battery,OUT,maintenance,15,885,870,CH-9725
+2025-04-16,Coolant,IN,purchase,13,1095,1108,INV-6566
+2025-04-16,Coolant,OUT,sale,8,1108,1100,CH-2064
+2025-04-16,Air Filter,OUT,workshop,7,1079,1072,CH-9878
+2025-04-16,Fuel Pump,OUT,workshop,7,908,901,CH-5747
+2025-04-17,Oil Filter,IN,purchase,34,612,646,INV-8133
+2025-04-17,Battery,IN,purchase,49,870,919,INV-2611
+2025-04-17,Fuel Pump,IN,purchase,44,901,945,INV-5360
+2025-04-17,Fuel Pump,OUT,maintenance,11,945,934,CH-5294
+2025-04-18,Oil Filter,IN,purchase,47,646,693,INV-9864
+2025-04-18,Battery,IN,purchase,42,919,961,INV-3757
+2025-04-18,Coolant,OUT,workshop,5,1100,1095,CH-3115
+2025-04-19,Coolant,OUT,maintenance,4,1095,1091,CH-4553
+2025-04-19,Air Filter,IN,purchase,33,1072,1105,INV-4157
+2025-04-19,Fuel Pump,OUT,workshop,7,934,927,CH-1972
+2025-04-20,Battery,OUT,sale,4,961,957,CH-2398
+2025-04-20,Coolant,OUT,maintenance,5,1091,1086,CH-3169
+2025-04-20,Air Filter,IN,purchase,37,1105,1142,INV-6387
+2025-04-20,Air Filter,OUT,maintenance,4,1142,1138,CH-1564
+2025-04-21,Oil Filter,IN,purchase,32,693,725,INV-8319
+2025-04-21,Battery,IN,purchase,31,957,988,INV-8621
+2025-04-21,Battery,OUT,sale,8,988,980,CH-1593
+2025-04-21,Coolant,IN,purchase,29,1086,1115,INV-9521
+2025-04-21,Air Filter,OUT,sale,2,1138,1136,CH-5859
+2025-04-22,Oil Filter,OUT,maintenance,3,725,722,CH-2915
+2025-04-22,Battery,OUT,sale,3,980,977,CH-7225
+2025-04-22,Coolant,IN,purchase,20,1115,1135,INV-7472
+2025-04-22,Air Filter,IN,purchase,29,1136,1165,INV-5836
+2025-04-22,Air Filter,OUT,maintenance,4,1165,1161,CH-5983
+2025-04-22,Fuel Pump,OUT,maintenance,10,927,917,CH-8985
+2025-04-23,Oil Filter,OUT,maintenance,1,722,721,CH-1644
+2025-04-23,Battery,OUT,workshop,4,977,973,CH-8198
+2025-04-23,Air Filter,IN,purchase,26,1161,1187,INV-1485
+2025-04-23,Air Filter,OUT,complaint,14,1187,1173,CH-1375
+2025-04-23,Fuel Pump,OUT,complaint,13,917,904,CH-5397
+2025-04-24,Oil Filter,OUT,maintenance,12,721,709,CH-1528
+2025-04-24,Air Filter,OUT,sale,7,1173,1166,CH-4367
+2025-04-24,Fuel Pump,IN,purchase,24,904,928,INV-1640
+2025-04-24,Fuel Pump,OUT,maintenance,15,928,913,CH-1188
+2025-04-25,Coolant,OUT,sale,14,1135,1121,CH-6763
+2025-04-25,Air Filter,OUT,workshop,7,1166,1159,CH-6628
+2025-04-25,Fuel Pump,OUT,complaint,10,913,903,CH-3591
+2025-04-26,Battery,OUT,workshop,6,973,967,CH-1493
+2025-04-26,Coolant,OUT,sale,10,1121,1111,CH-9607
+2025-04-26,Fuel Pump,IN,purchase,20,903,923,INV-9246
+2025-04-26,Fuel Pump,OUT,workshop,11,923,912,CH-5915
+2025-04-27,Coolant,IN,purchase,41,1111,1152,INV-5275
+2025-04-27,Coolant,OUT,sale,4,1152,1148,CH-4964
+2025-04-27,Fuel Pump,OUT,maintenance,4,912,908,CH-5388
+2025-04-28,Coolant,OUT,workshop,11,1148,1137,CH-5410
+2025-04-28,Air Filter,OUT,workshop,3,1159,1156,CH-6239
+2025-04-28,Fuel Pump,OUT,maintenance,14,908,894,CH-4937
+2025-04-29,Oil Filter,OUT,complaint,14,709,695,CH-2971
+2025-04-29,Battery,OUT,complaint,3,967,964,CH-9236
+2025-04-29,Coolant,IN,purchase,46,1137,1183,INV-4456
+2025-04-29,Coolant,OUT,sale,7,1183,1176,CH-2953
+2025-04-29,Fuel Pump,OUT,maintenance,6,894,888,CH-8046
+2025-04-30,Battery,OUT,workshop,12,964,952,CH-5264
+2025-04-30,Coolant,OUT,workshop,5,1176,1171,CH-2903
+2025-04-30,Air Filter,OUT,complaint,10,1156,1146,CH-2484
+2025-04-30,Fuel Pump,IN,purchase,15,888,903,INV-9257
+2025-05-01,Oil Filter,OUT,maintenance,8,695,687,CH-2003
+2025-05-01,Battery,OUT,sale,14,952,938,CH-7054
+2025-05-01,Coolant,OUT,sale,10,1171,1161,CH-4966
+2025-05-01,Air Filter,IN,purchase,27,1146,1173,INV-5867
+2025-05-02,Oil Filter,OUT,sale,6,687,681,CH-2258
+2025-05-02,Battery,OUT,sale,8,938,930,CH-2437
+2025-05-02,Coolant,OUT,maintenance,2,1161,1159,CH-8475
+2025-05-02,Fuel Pump,OUT,complaint,14,903,889,CH-2816
+2025-05-03,Battery,OUT,complaint,10,930,920,CH-8286
+2025-05-03,Coolant,OUT,workshop,6,1159,1153,CH-6384
+2025-05-03,Air Filter,IN,purchase,28,1173,1201,INV-7584
+2025-05-03,Fuel Pump,OUT,complaint,12,889,877,CH-1004
+2025-05-04,Oil Filter,OUT,maintenance,13,681,668,CH-4219
+2025-05-04,Battery,OUT,maintenance,14,920,906,CH-4644
+2025-05-04,Coolant,IN,purchase,49,1153,1202,INV-7147
+2025-05-04,Coolant,OUT,complaint,10,1202,1192,CH-3458
+2025-05-04,Air Filter,OUT,sale,2,1201,1199,CH-8189
+2025-05-04,Fuel Pump,OUT,workshop,3,877,874,CH-4572
+2025-05-05,Oil Filter,OUT,maintenance,11,668,657,CH-5525
+2025-05-05,Battery,OUT,sale,15,906,891,CH-1272
+2025-05-05,Air Filter,OUT,workshop,4,1199,1195,CH-7476
+2025-05-05,Fuel Pump,OUT,maintenance,7,874,867,CH-6154
+2025-05-06,Oil Filter,OUT,maintenance,5,657,652,CH-4248
+2025-05-06,Coolant,OUT,complaint,7,1192,1185,CH-8575
+2025-05-06,Air Filter,OUT,sale,7,1195,1188,CH-6008
+2025-05-06,Fuel Pump,OUT,complaint,4,867,863,CH-4433
+2025-05-07,Battery,IN,purchase,14,891,905,INV-6092
+2025-05-07,Battery,OUT,sale,8,905,897,CH-4917
+2025-05-07,Coolant,IN,purchase,43,1185,1228,INV-2379
+2025-05-07,Air Filter,IN,purchase,18,1188,1206,INV-7594
+2025-05-07,Fuel Pump,OUT,maintenance,5,863,858,CH-7238
+2025-05-08,Oil Filter,IN,purchase,15,652,667,INV-3602
+2025-05-08,Oil Filter,OUT,sale,10,667,657,CH-2728
+2025-05-08,Coolant,OUT,sale,11,1228,1217,CH-5566
+2025-05-08,Air Filter,IN,purchase,47,1206,1253,INV-7993
+2025-05-08,Air Filter,OUT,workshop,8,1253,1245,CH-2943
+2025-05-09,Battery,OUT,complaint,2,897,895,CH-1599
+2025-05-09,Air Filter,IN,purchase,18,1245,1263,INV-5387
+2025-05-09,Air Filter,OUT,complaint,8,1263,1255,CH-9182
+2025-05-09,Fuel Pump,IN,purchase,32,858,890,INV-5724
+2025-05-09,Fuel Pump,OUT,complaint,10,890,880,CH-7358
+2025-05-10,Battery,OUT,maintenance,11,895,884,CH-3236
+2025-05-10,Coolant,OUT,complaint,15,1217,1202,CH-3107
+2025-05-10,Air Filter,IN,purchase,50,1255,1305,INV-8301
+2025-05-10,Air Filter,OUT,workshop,3,1305,1302,CH-2654
+2025-05-11,Battery,IN,purchase,23,884,907,INV-3512
+2025-05-11,Battery,OUT,maintenance,13,907,894,CH-4527
+2025-05-11,Coolant,OUT,maintenance,10,1202,1192,CH-4349
+2025-05-11,Air Filter,OUT,complaint,15,1302,1287,CH-8101
+2025-05-11,Fuel Pump,OUT,workshop,4,880,876,CH-6695
+2025-05-12,Battery,IN,purchase,23,894,917,INV-2032
+2025-05-12,Battery,OUT,sale,15,917,902,CH-6704
+2025-05-12,Air Filter,IN,purchase,43,1287,1330,INV-6946
+2025-05-12,Air Filter,OUT,complaint,4,1330,1326,CH-2262
+2025-05-12,Fuel Pump,OUT,workshop,9,876,867,CH-7847
+2025-05-13,Air Filter,OUT,complaint,15,1326,1311,CH-1830
+2025-05-13,Fuel Pump,IN,purchase,15,867,882,INV-7617
+2025-05-13,Fuel Pump,OUT,maintenance,9,882,873,CH-7980
+2025-05-14,Oil Filter,IN,purchase,49,657,706,INV-3093
+2025-05-14,Oil Filter,OUT,workshop,3,706,703,CH-2476
+2025-05-14,Battery,IN,purchase,38,902,940,INV-4489
+2025-05-14,Battery,OUT,maintenance,7,940,933,CH-9482
+2025-05-14,Air Filter,OUT,workshop,2,1311,1309,CH-4539
+2025-05-14,Fuel Pump,OUT,complaint,4,873,869,CH-3996
+2025-05-15,Battery,OUT,workshop,8,933,925,CH-8579
+2025-05-15,Coolant,OUT,complaint,14,1192,1178,CH-2461
+2025-05-15,Air Filter,IN,purchase,42,1309,1351,INV-5175
+2025-05-15,Air Filter,OUT,complaint,9,1351,1342,CH-4841
+2025-05-16,Oil Filter,IN,purchase,47,703,750,INV-4369
+2025-05-16,Oil Filter,OUT,maintenance,6,750,744,CH-6014
+2025-05-16,Battery,OUT,sale,14,925,911,CH-4521
+2025-05-16,Coolant,IN,purchase,41,1178,1219,INV-4564
+2025-05-16,Coolant,OUT,maintenance,14,1219,1205,CH-6805
+2025-05-16,Fuel Pump,IN,purchase,21,869,890,INV-7624
+2025-05-16,Fuel Pump,OUT,sale,10,890,880,CH-4657
+2025-05-17,Oil Filter,OUT,complaint,8,744,736,CH-4955
+2025-05-17,Battery,OUT,complaint,15,911,896,CH-5368
+2025-05-17,Air Filter,OUT,sale,12,1342,1330,CH-5279
+2025-05-17,Fuel Pump,OUT,sale,2,880,878,CH-5217
+2025-05-18,Oil Filter,OUT,complaint,3,736,733,CH-4622
+2025-05-18,Battery,OUT,workshop,4,896,892,CH-4542
+2025-05-18,Coolant,OUT,maintenance,11,1205,1194,CH-6269
+2025-05-18,Fuel Pump,OUT,workshop,1,878,877,CH-3784
+2025-05-19,Coolant,IN,purchase,10,1194,1204,INV-3777
+2025-05-19,Air Filter,IN,purchase,40,1330,1370,INV-3926
+2025-05-19,Air Filter,OUT,maintenance,7,1370,1363,CH-3382
+2025-05-19,Fuel Pump,OUT,workshop,11,877,866,CH-6087
+2025-05-20,Oil Filter,OUT,maintenance,8,733,725,CH-8005
+2025-05-20,Battery,IN,purchase,50,892,942,INV-3867
+2025-05-20,Coolant,OUT,maintenance,4,1204,1200,CH-5041
+2025-05-20,Air Filter,OUT,workshop,14,1363,1349,CH-4716
+2025-05-20,Fuel Pump,IN,purchase,13,866,879,INV-1925
+2025-05-20,Fuel Pump,OUT,maintenance,3,879,876,CH-3173
+2025-05-21,Oil Filter,OUT,complaint,3,725,722,CH-3193
+2025-05-21,Battery,IN,purchase,23,942,965,INV-2953
+2025-05-21,Coolant,OUT,maintenance,2,1200,1198,CH-4568
+2025-05-21,Air Filter,IN,purchase,39,1349,1388,INV-6943
+2025-05-21,Fuel Pump,OUT,complaint,5,876,871,CH-2114
+2025-05-22,Oil Filter,IN,purchase,28,722,750,INV-7685
+2025-05-22,Oil Filter,OUT,maintenance,12,750,738,CH-8083
+2025-05-22,Coolant,IN,purchase,46,1198,1244,INV-4678
+2025-05-22,Coolant,OUT,workshop,2,1244,1242,CH-6246
+2025-05-23,Oil Filter,IN,purchase,42,738,780,INV-8202
+2025-05-23,Battery,IN,purchase,44,965,1009,INV-1405
+2025-05-23,Coolant,OUT,workshop,6,1242,1236,CH-3814
+2025-05-23,Air Filter,IN,purchase,35,1388,1423,INV-7633
+2025-05-23,Air Filter,OUT,workshop,8,1423,1415,CH-8684
+2025-05-23,Fuel Pump,IN,purchase,17,871,888,INV-9582
+2025-05-23,Fuel Pump,OUT,workshop,4,888,884,CH-2961
+2025-05-24,Oil Filter,OUT,sale,2,780,778,CH-1066
+2025-05-24,Coolant,OUT,complaint,7,1236,1229,CH-3062
+2025-05-24,Air Filter,OUT,maintenance,8,1415,1407,CH-8542
+2025-05-24,Fuel Pump,IN,purchase,38,884,922,INV-4242
+2025-05-24,Fuel Pump,OUT,maintenance,11,922,911,CH-3644
+2025-05-25,Oil Filter,IN,purchase,33,778,811,INV-9164
+2025-05-25,Oil Filter,OUT,maintenance,11,811,800,CH-8654
+2025-05-25,Battery,OUT,sale,10,1009,999,CH-9375
+2025-05-25,Coolant,IN,purchase,11,1229,1240,INV-5037
+2025-05-25,Coolant,OUT,sale,7,1240,1233,CH-8735
+2025-05-25,Air Filter,IN,purchase,32,1407,1439,INV-2399
+2025-05-25,Air Filter,OUT,maintenance,1,1439,1438,CH-4862
+2025-05-25,Fuel Pump,OUT,maintenance,2,911,909,CH-2984
+2025-05-26,Oil Filter,OUT,sale,6,800,794,CH-6501
+2025-05-26,Battery,OUT,sale,13,999,986,CH-5007
+2025-05-26,Coolant,OUT,workshop,10,1233,1223,CH-6269
+2025-05-26,Fuel Pump,OUT,workshop,15,909,894,CH-4607
+2025-05-27,Oil Filter,IN,purchase,24,794,818,INV-9445
+2025-05-27,Oil Filter,OUT,workshop,3,818,815,CH-2549
+2025-05-27,Air Filter,OUT,complaint,11,1438,1427,CH-3574
+2025-05-27,Fuel Pump,OUT,complaint,6,894,888,CH-7472
+2025-05-28,Oil Filter,OUT,maintenance,15,815,800,CH-2950
+2025-05-28,Battery,OUT,sale,12,986,974,CH-9198
+2025-05-28,Fuel Pump,IN,purchase,38,888,926,INV-1569
+2025-05-28,Fuel Pump,OUT,complaint,13,926,913,CH-3339
+2025-05-29,Battery,OUT,complaint,2,974,972,CH-1418
+2025-05-29,Air Filter,IN,purchase,15,1427,1442,INV-2316
+2025-05-29,Fuel Pump,OUT,workshop,11,913,902,CH-3098
+2025-05-30,Oil Filter,OUT,workshop,2,800,798,CH-9945
+2025-05-30,Battery,OUT,sale,7,972,965,CH-6375
+2025-05-30,Coolant,OUT,maintenance,2,1223,1221,CH-4044
+2025-05-30,Air Filter,IN,purchase,34,1442,1476,INV-8178
+2025-05-30,Air Filter,OUT,complaint,8,1476,1468,CH-8765
+2025-05-31,Oil Filter,IN,purchase,48,798,846,INV-2337
+2025-05-31,Air Filter,OUT,sale,2,1468,1466,CH-3697
+2025-05-31,Fuel Pump,OUT,sale,13,902,889,CH-5583
+2025-06-01,Oil Filter,OUT,workshop,11,846,835,CH-1410
+2025-06-01,Battery,OUT,workshop,2,965,963,CH-9614
+2025-06-01,Coolant,OUT,complaint,9,1221,1212,CH-4963
+2025-06-01,Air Filter,OUT,sale,4,1466,1462,CH-1796
+2025-06-01,Fuel Pump,OUT,sale,11,889,878,CH-6416
+2025-06-02,Oil Filter,IN,purchase,12,835,847,INV-6321
+2025-06-02,Battery,OUT,sale,15,963,948,CH-1436
+2025-06-02,Coolant,OUT,workshop,11,1212,1201,CH-9766
+2025-06-02,Air Filter,IN,purchase,45,1462,1507,INV-4404
+2025-06-02,Air Filter,OUT,complaint,8,1507,1499,CH-9943
+2025-06-02,Fuel Pump,OUT,sale,7,878,871,CH-2003
+2025-06-03,Oil Filter,IN,purchase,32,847,879,INV-4710
+2025-06-03,Oil Filter,OUT,complaint,1,879,878,CH-9394
+2025-06-03,Coolant,IN,purchase,29,1201,1230,INV-2591
+2025-06-03,Air Filter,OUT,workshop,15,1499,1484,CH-7466
+2025-06-03,Fuel Pump,OUT,maintenance,11,871,860,CH-3086
+2025-06-04,Oil Filter,OUT,maintenance,10,878,868,CH-4705
+2025-06-04,Battery,OUT,maintenance,7,948,941,CH-8897
+2025-06-04,Air Filter,IN,purchase,12,1484,1496,INV-8741
+2025-06-04,Air Filter,OUT,complaint,4,1496,1492,CH-4721
+2025-06-05,Oil Filter,OUT,workshop,13,868,855,CH-5177
+2025-06-05,Battery,OUT,sale,8,941,933,CH-9722
+2025-06-05,Coolant,OUT,maintenance,15,1230,1215,CH-1198
+2025-06-05,Fuel Pump,IN,purchase,35,860,895,INV-5876
+2025-06-06,Oil Filter,IN,purchase,42,855,897,INV-1359
+2025-06-06,Oil Filter,OUT,workshop,15,897,882,CH-1488
+2025-06-06,Battery,OUT,complaint,12,933,921,CH-6276
+2025-06-07,Oil Filter,IN,purchase,40,882,922,INV-4762
+2025-06-07,Oil Filter,OUT,sale,6,922,916,CH-9420
+2025-06-07,Battery,IN,purchase,37,921,958,INV-3762
+2025-06-07,Battery,OUT,workshop,11,958,947,CH-3376
+2025-06-07,Coolant,IN,purchase,25,1215,1240,INV-1785
+2025-06-07,Coolant,OUT,maintenance,1,1240,1239,CH-5550
+2025-06-07,Air Filter,IN,purchase,31,1492,1523,INV-6573
+2025-06-07,Air Filter,OUT,workshop,13,1523,1510,CH-8835
+2025-06-07,Fuel Pump,OUT,complaint,5,895,890,CH-9844
+2025-06-08,Oil Filter,OUT,maintenance,4,916,912,CH-2672
+2025-06-08,Battery,IN,purchase,11,947,958,INV-5902
+2025-06-08,Battery,OUT,sale,4,958,954,CH-2196
+2025-06-08,Coolant,OUT,workshop,7,1239,1232,CH-1475
+2025-06-08,Air Filter,IN,purchase,22,1510,1532,INV-6173
+2025-06-08,Air Filter,OUT,workshop,4,1532,1528,CH-4794
+2025-06-08,Fuel Pump,OUT,maintenance,13,890,877,CH-4624
+2025-06-09,Coolant,OUT,maintenance,8,1232,1224,CH-3241
+2025-06-09,Air Filter,OUT,sale,13,1528,1515,CH-3041
+2025-06-09,Fuel Pump,OUT,sale,7,877,870,CH-3761
+2025-06-10,Oil Filter,OUT,sale,9,912,903,CH-6054
+2025-06-10,Battery,IN,purchase,43,954,997,INV-1071
+2025-06-10,Coolant,OUT,maintenance,6,1224,1218,CH-5311
+2025-06-10,Air Filter,IN,purchase,41,1515,1556,INV-9934
+2025-06-10,Fuel Pump,IN,purchase,30,870,900,INV-9194
+2025-06-10,Fuel Pump,OUT,maintenance,15,900,885,CH-9755
+2025-06-11,Oil Filter,OUT,complaint,9,903,894,CH-8330
+2025-06-11,Battery,IN,purchase,48,997,1045,INV-2804
+2025-06-11,Battery,OUT,sale,13,1045,1032,CH-5615
+2025-06-11,Air Filter,IN,purchase,24,1556,1580,INV-5097
+2025-06-11,Air Filter,OUT,complaint,3,1580,1577,CH-3744
+2025-06-11,Fuel Pump,IN,purchase,46,885,931,INV-6393
+2025-06-12,Oil Filter,OUT,complaint,8,894,886,CH-5362
+2025-06-12,Battery,IN,purchase,16,1032,1048,INV-4635
+2025-06-12,Battery,OUT,workshop,13,1048,1035,CH-3915
+2025-06-12,Coolant,OUT,maintenance,11,1218,1207,CH-3066
+2025-06-12,Air Filter,IN,purchase,49,1577,1626,INV-5755
+2025-06-12,Air Filter,OUT,complaint,3,1626,1623,CH-9239
+2025-06-12,Fuel Pump,OUT,sale,10,931,921,CH-8504
+2025-06-13,Coolant,IN,purchase,50,1207,1257,INV-6400
+2025-06-13,Fuel Pump,OUT,workshop,5,921,916,CH-6604
+2025-06-14,Oil Filter,OUT,maintenance,11,886,875,CH-3201
+2025-06-14,Battery,IN,purchase,21,1035,1056,INV-2781
+2025-06-14,Coolant,OUT,sale,12,1257,1245,CH-8570
+2025-06-14,Air Filter,OUT,complaint,14,1623,1609,CH-3243
+2025-06-14,Fuel Pump,OUT,workshop,8,916,908,CH-2181
+2025-06-15,Oil Filter,OUT,workshop,10,875,865,CH-7126
+2025-06-15,Coolant,OUT,sale,9,1245,1236,CH-5309
+2025-06-15,Air Filter,OUT,complaint,2,1609,1607,CH-7992
+2025-06-15,Fuel Pump,OUT,maintenance,12,908,896,CH-4968
+2025-06-16,Oil Filter,OUT,workshop,3,865,862,CH-6030
+2025-06-16,Battery,IN,purchase,50,1056,1106,INV-6160
+2025-06-16,Battery,OUT,workshop,11,1106,1095,CH-3276
+2025-06-16,Coolant,OUT,sale,3,1236,1233,CH-6754
+2025-06-16,Air Filter,OUT,complaint,9,1607,1598,CH-2210
+2025-06-16,Fuel Pump,OUT,complaint,15,896,881,CH-6354
+2025-06-17,Coolant,IN,purchase,29,1233,1262,INV-3311
+2025-06-17,Air Filter,OUT,maintenance,7,1598,1591,CH-5783
+2025-06-17,Fuel Pump,OUT,complaint,15,881,866,CH-6704
+2025-06-18,Battery,OUT,complaint,5,1095,1090,CH-8790
+2025-06-18,Coolant,OUT,workshop,15,1262,1247,CH-4698
+2025-06-18,Air Filter,OUT,complaint,12,1591,1579,CH-1716
+2025-06-18,Fuel Pump,OUT,complaint,6,866,860,CH-9409
+2025-06-19,Oil Filter,OUT,maintenance,15,862,847,CH-3184
+2025-06-19,Battery,OUT,maintenance,10,1090,1080,CH-7967
+2025-06-19,Coolant,IN,purchase,39,1247,1286,INV-4336
+2025-06-19,Coolant,OUT,workshop,6,1286,1280,CH-1711
+2025-06-19,Air Filter,IN,purchase,44,1579,1623,INV-7467
+2025-06-19,Fuel Pump,OUT,maintenance,6,860,854,CH-7422
+2025-06-20,Oil Filter,OUT,sale,14,847,833,CH-4869
+2025-06-20,Battery,OUT,sale,1,1080,1079,CH-1935
+2025-06-20,Coolant,IN,purchase,12,1280,1292,INV-2546
+2025-06-20,Coolant,OUT,complaint,1,1292,1291,CH-4262
+2025-06-20,Air Filter,OUT,sale,12,1623,1611,CH-3285
+2025-06-20,Fuel Pump,IN,purchase,33,854,887,INV-4697
+2025-06-20,Fuel Pump,OUT,workshop,14,887,873,CH-2640
+2025-06-21,Oil Filter,IN,purchase,18,833,851,INV-3669
+2025-06-21,Oil Filter,OUT,workshop,5,851,846,CH-5360
+2025-06-21,Battery,IN,purchase,50,1079,1129,INV-9379
+2025-06-21,Coolant,OUT,complaint,8,1291,1283,CH-5040
+2025-06-21,Fuel Pump,OUT,maintenance,1,873,872,CH-5107
+2025-06-22,Oil Filter,OUT,complaint,5,846,841,CH-5916
+2025-06-22,Battery,OUT,workshop,9,1129,1120,CH-7276
+2025-06-22,Coolant,IN,purchase,15,1283,1298,INV-8133
+2025-06-22,Air Filter,OUT,sale,10,1611,1601,CH-5593
+2025-06-23,Oil Filter,OUT,maintenance,9,841,832,CH-8062
+2025-06-23,Battery,OUT,maintenance,11,1120,1109,CH-8132
+2025-06-23,Coolant,OUT,workshop,15,1298,1283,CH-7458
+2025-06-23,Air Filter,IN,purchase,36,1601,1637,INV-3551
+2025-06-23,Air Filter,OUT,sale,15,1637,1622,CH-3556
+2025-06-23,Fuel Pump,OUT,workshop,15,872,857,CH-9273
+2025-06-24,Oil Filter,OUT,maintenance,4,832,828,CH-7450
+2025-06-24,Coolant,OUT,workshop,4,1283,1279,CH-1644
+2025-06-24,Air Filter,OUT,workshop,3,1622,1619,CH-8577
+2025-06-24,Fuel Pump,IN,purchase,17,857,874,INV-8121
+2025-06-24,Fuel Pump,OUT,sale,4,874,870,CH-1719
+2025-06-25,Oil Filter,OUT,workshop,9,828,819,CH-7217
+2025-06-25,Battery,IN,purchase,41,1109,1150,INV-1431
+2025-06-25,Battery,OUT,complaint,4,1150,1146,CH-3078
+2025-06-25,Air Filter,OUT,maintenance,3,1619,1616,CH-5791
+2025-06-25,Fuel Pump,IN,purchase,41,870,911,INV-2100
+2025-06-25,Fuel Pump,OUT,maintenance,4,911,907,CH-6628
+2025-06-26,Battery,IN,purchase,16,1146,1162,INV-8247
+2025-06-26,Coolant,IN,purchase,42,1279,1321,INV-8609
+2025-06-26,Coolant,OUT,sale,4,1321,1317,CH-7898
+2025-06-26,Air Filter,OUT,workshop,1,1616,1615,CH-7480
+2025-06-26,Fuel Pump,OUT,complaint,13,907,894,CH-4909
+2025-06-27,Oil Filter,OUT,sale,7,819,812,CH-7492
+2025-06-27,Battery,OUT,maintenance,15,1162,1147,CH-6949
+2025-06-27,Coolant,IN,purchase,20,1317,1337,INV-3696
+2025-06-27,Coolant,OUT,complaint,11,1337,1326,CH-6993
+2025-06-27,Fuel Pump,OUT,complaint,15,894,879,CH-5740
+2025-06-28,Battery,IN,purchase,34,1147,1181,INV-8038
+2025-06-28,Coolant,IN,purchase,14,1326,1340,INV-8394
+2025-06-28,Coolant,OUT,sale,1,1340,1339,CH-3520
+2025-06-28,Fuel Pump,OUT,sale,8,879,871,CH-8055
+2025-06-29,Oil Filter,IN,purchase,41,812,853,INV-7259
+2025-06-29,Oil Filter,OUT,workshop,5,853,848,CH-3449
+2025-06-29,Coolant,OUT,workshop,5,1339,1334,CH-5058
+2025-06-29,Air Filter,OUT,sale,4,1615,1611,CH-7620
+2025-06-30,Battery,IN,purchase,11,1181,1192,INV-3997
+2025-06-30,Air Filter,IN,purchase,36,1611,1647,INV-6687
+2025-06-30,Air Filter,OUT,complaint,3,1647,1644,CH-6848
+2025-07-01,Oil Filter,IN,purchase,43,848,891,INV-1122
+2025-07-01,Oil Filter,OUT,workshop,1,891,890,CH-6333
+2025-07-01,Air Filter,IN,purchase,10,1644,1654,INV-5573
+2025-07-01,Air Filter,OUT,workshop,6,1654,1648,CH-9389
+2025-07-02,Oil Filter,OUT,complaint,4,890,886,CH-3563
+2025-07-02,Battery,OUT,maintenance,12,1192,1180,CH-3561
+2025-07-02,Coolant,OUT,maintenance,15,1334,1319,CH-5982
+2025-07-02,Air Filter,OUT,complaint,14,1648,1634,CH-5327
+2025-07-02,Fuel Pump,IN,purchase,28,871,899,INV-1889
+2025-07-03,Oil Filter,OUT,workshop,12,886,874,CH-4874
+2025-07-03,Battery,OUT,workshop,7,1180,1173,CH-1175
+2025-07-03,Coolant,OUT,workshop,11,1319,1308,CH-6818
+2025-07-03,Air Filter,OUT,maintenance,13,1634,1621,CH-6877
+2025-07-03,Fuel Pump,IN,purchase,38,899,937,INV-1833
+2025-07-04,Battery,OUT,complaint,4,1173,1169,CH-1344
+2025-07-04,Coolant,IN,purchase,10,1308,1318,INV-6606
+2025-07-04,Air Filter,OUT,complaint,9,1621,1612,CH-2468
+2025-07-04,Fuel Pump,OUT,complaint,10,937,927,CH-2771
+2025-07-05,Oil Filter,IN,purchase,12,874,886,INV-6884
+2025-07-05,Coolant,OUT,sale,5,1318,1313,CH-6745
+2025-07-05,Air Filter,OUT,complaint,11,1612,1601,CH-6387
+2025-07-05,Fuel Pump,OUT,workshop,15,927,912,CH-2750
+2025-07-06,Battery,OUT,sale,1,1169,1168,CH-1472
+2025-07-07,Oil Filter,OUT,sale,3,886,883,CH-4343
+2025-07-07,Coolant,OUT,maintenance,15,1313,1298,CH-5325
+2025-07-07,Air Filter,IN,purchase,32,1601,1633,INV-2903
+2025-07-07,Air Filter,OUT,complaint,2,1633,1631,CH-6929
+2025-07-07,Fuel Pump,IN,purchase,20,912,932,INV-8871
+2025-07-07,Fuel Pump,OUT,sale,10,932,922,CH-4613
+2025-07-08,Oil Filter,OUT,workshop,15,883,868,CH-7437
+2025-07-08,Coolant,IN,purchase,10,1298,1308,INV-6021
+2025-07-08,Air Filter,IN,purchase,24,1631,1655,INV-4463
+2025-07-08,Air Filter,OUT,sale,3,1655,1652,CH-1406
+2025-07-08,Fuel Pump,OUT,maintenance,6,922,916,CH-3143
+2025-07-09,Coolant,IN,purchase,26,1308,1334,INV-8994
+2025-07-09,Air Filter,OUT,maintenance,2,1652,1650,CH-7837
+2025-07-09,Fuel Pump,OUT,maintenance,4,916,912,CH-4286
+2025-07-10,Battery,OUT,workshop,14,1168,1154,CH-4747
+2025-07-10,Coolant,IN,purchase,43,1334,1377,INV-9631
+2025-07-10,Coolant,OUT,complaint,11,1377,1366,CH-6519
+2025-07-10,Air Filter,OUT,maintenance,1,1650,1649,CH-8811
+2025-07-10,Fuel Pump,OUT,sale,3,912,909,CH-6863
+2025-07-11,Coolant,OUT,workshop,12,1366,1354,CH-9129
+2025-07-11,Fuel Pump,IN,purchase,48,909,957,INV-9842
+2025-07-11,Fuel Pump,OUT,sale,15,957,942,CH-8118
+2025-07-12,Oil Filter,OUT,maintenance,12,868,856,CH-5237
+2025-07-12,Battery,IN,purchase,25,1154,1179,INV-8552
+2025-07-12,Battery,OUT,workshop,4,1179,1175,CH-4718
+2025-07-12,Coolant,IN,purchase,48,1354,1402,INV-6504
+2025-07-12,Coolant,OUT,sale,15,1402,1387,CH-7969
+2025-07-12,Air Filter,OUT,sale,14,1649,1635,CH-4775
+2025-07-13,Oil Filter,IN,purchase,36,856,892,INV-2639
+2025-07-13,Oil Filter,OUT,maintenance,4,892,888,CH-3588
+2025-07-13,Battery,IN,purchase,45,1175,1220,INV-5969
+2025-07-13,Battery,OUT,sale,6,1220,1214,CH-9563
+2025-07-13,Coolant,OUT,complaint,15,1387,1372,CH-8587
+2025-07-13,Air Filter,IN,purchase,29,1635,1664,INV-3475
+2025-07-13,Air Filter,OUT,sale,11,1664,1653,CH-1747
+2025-07-13,Fuel Pump,OUT,sale,3,942,939,CH-8318
+2025-07-14,Oil Filter,OUT,maintenance,13,888,875,CH-3372
+2025-07-14,Battery,OUT,sale,11,1214,1203,CH-3484
+2025-07-14,Coolant,IN,purchase,15,1372,1387,INV-4331
+2025-07-14,Coolant,OUT,maintenance,15,1387,1372,CH-8511
+2025-07-14,Air Filter,OUT,sale,15,1653,1638,CH-2835
+2025-07-14,Fuel Pump,IN,purchase,29,939,968,INV-6700
+2025-07-14,Fuel Pump,OUT,maintenance,1,968,967,CH-4644
+2025-07-15,Oil Filter,OUT,maintenance,12,875,863,CH-4394
+2025-07-15,Battery,IN,purchase,27,1203,1230,INV-8100
+2025-07-15,Battery,OUT,workshop,4,1230,1226,CH-8078
+2025-07-15,Coolant,OUT,workshop,8,1372,1364,CH-9762
+2025-07-15,Air Filter,OUT,workshop,13,1638,1625,CH-1030
+2025-07-15,Fuel Pump,OUT,sale,3,967,964,CH-6317
+2025-07-16,Oil Filter,OUT,sale,9,863,854,CH-5861
+2025-07-16,Battery,IN,purchase,35,1226,1261,INV-1623
+2025-07-16,Coolant,OUT,maintenance,3,1364,1361,CH-5043
+2025-07-16,Air Filter,IN,purchase,41,1625,1666,INV-9007
+2025-07-16,Air Filter,OUT,complaint,1,1666,1665,CH-5842
+2025-07-16,Fuel Pump,OUT,workshop,9,964,955,CH-9995
+2025-07-17,Oil Filter,OUT,workshop,1,854,853,CH-6331
+2025-07-17,Battery,IN,purchase,17,1261,1278,INV-9855
+2025-07-17,Battery,OUT,complaint,5,1278,1273,CH-6998
+2025-07-17,Fuel Pump,OUT,complaint,8,955,947,CH-6133
+2025-07-18,Oil Filter,IN,purchase,13,853,866,INV-4109
+2025-07-18,Oil Filter,OUT,workshop,10,866,856,CH-3425
+2025-07-18,Battery,IN,purchase,35,1273,1308,INV-1140
+2025-07-18,Battery,OUT,complaint,1,1308,1307,CH-8477
+2025-07-18,Coolant,OUT,complaint,12,1361,1349,CH-7373
+2025-07-18,Air Filter,OUT,sale,7,1665,1658,CH-5485
+2025-07-19,Battery,IN,purchase,30,1307,1337,INV-1541
+2025-07-19,Battery,OUT,sale,6,1337,1331,CH-6198
+2025-07-19,Coolant,OUT,maintenance,14,1349,1335,CH-6460
+2025-07-19,Air Filter,IN,purchase,27,1658,1685,INV-9455
+2025-07-19,Air Filter,OUT,maintenance,13,1685,1672,CH-8617
+2025-07-19,Fuel Pump,IN,purchase,25,947,972,INV-5823
+2025-07-19,Fuel Pump,OUT,workshop,7,972,965,CH-4197
+2025-07-20,Oil Filter,IN,purchase,37,856,893,INV-2370
+2025-07-20,Oil Filter,OUT,sale,3,893,890,CH-9828
+2025-07-20,Battery,OUT,sale,2,1331,1329,CH-1901
+2025-07-20,Coolant,OUT,complaint,4,1335,1331,CH-5499
+2025-07-21,Oil Filter,IN,purchase,39,890,929,INV-5338
+2025-07-21,Battery,OUT,maintenance,11,1329,1318,CH-4799
+2025-07-21,Coolant,IN,purchase,49,1331,1380,INV-5786
+2025-07-21,Coolant,OUT,workshop,15,1380,1365,CH-9652
+2025-07-21,Air Filter,IN,purchase,27,1672,1699,INV-2677
+2025-07-21,Air Filter,OUT,workshop,6,1699,1693,CH-1582
+2025-07-21,Fuel Pump,IN,purchase,29,965,994,INV-3710
+2025-07-21,Fuel Pump,OUT,sale,5,994,989,CH-5860
+2025-07-22,Oil Filter,IN,purchase,50,929,979,INV-7527
+2025-07-22,Oil Filter,OUT,sale,14,979,965,CH-1375
+2025-07-22,Battery,IN,purchase,11,1318,1329,INV-7208
+2025-07-22,Battery,OUT,sale,10,1329,1319,CH-3852
+2025-07-22,Coolant,OUT,complaint,12,1365,1353,CH-1645
+2025-07-22,Air Filter,IN,purchase,39,1693,1732,INV-6521
+2025-07-22,Air Filter,OUT,complaint,12,1732,1720,CH-9427
+2025-07-22,Fuel Pump,IN,purchase,23,989,1012,INV-6221
+2025-07-22,Fuel Pump,OUT,sale,10,1012,1002,CH-8216
+2025-07-23,Oil Filter,IN,purchase,34,965,999,INV-6052
+2025-07-23,Oil Filter,OUT,complaint,2,999,997,CH-6158
+2025-07-23,Battery,OUT,complaint,10,1319,1309,CH-3065
+2025-07-23,Air Filter,OUT,complaint,11,1720,1709,CH-7004
+2025-07-23,Fuel Pump,OUT,sale,9,1002,993,CH-5430
+2025-07-24,Oil Filter,OUT,workshop,5,997,992,CH-1805
+2025-07-24,Battery,IN,purchase,29,1309,1338,INV-5138
+2025-07-24,Battery,OUT,sale,5,1338,1333,CH-3264
+2025-07-24,Coolant,OUT,workshop,7,1353,1346,CH-5355
+2025-07-24,Air Filter,IN,purchase,33,1709,1742,INV-7592
+2025-07-24,Air Filter,OUT,workshop,3,1742,1739,CH-4687
+2025-07-24,Fuel Pump,OUT,workshop,6,993,987,CH-5123
+2025-07-25,Oil Filter,OUT,sale,6,992,986,CH-8477
+2025-07-25,Battery,OUT,workshop,15,1333,1318,CH-2379
+2025-07-25,Coolant,OUT,maintenance,3,1346,1343,CH-2256
+2025-07-25,Air Filter,OUT,workshop,14,1739,1725,CH-5486
+2025-07-26,Oil Filter,OUT,maintenance,14,986,972,CH-7078
+2025-07-26,Battery,OUT,sale,12,1318,1306,CH-3699
+2025-07-26,Coolant,OUT,complaint,5,1343,1338,CH-2556
+2025-07-26,Air Filter,OUT,sale,1,1725,1724,CH-9284
+2025-07-27,Oil Filter,IN,purchase,17,972,989,INV-2574
+2025-07-27,Oil Filter,OUT,complaint,1,989,988,CH-6082
+2025-07-27,Battery,OUT,workshop,13,1306,1293,CH-9633
+2025-07-27,Coolant,OUT,maintenance,7,1338,1331,CH-6744
+2025-07-27,Air Filter,OUT,workshop,7,1724,1717,CH-9494
+2025-07-28,Battery,OUT,sale,7,1293,1286,CH-6833
+2025-07-28,Coolant,OUT,workshop,15,1331,1316,CH-4612
+2025-07-28,Air Filter,IN,purchase,42,1717,1759,INV-4440
+2025-07-28,Air Filter,OUT,maintenance,2,1759,1757,CH-4440
+2025-07-28,Fuel Pump,IN,purchase,19,987,1006,INV-8761
+2025-07-28,Fuel Pump,OUT,sale,1,1006,1005,CH-2166
+2025-07-29,Oil Filter,IN,purchase,15,988,1003,INV-7579
+2025-07-29,Battery,OUT,sale,14,1286,1272,CH-5615
+2025-07-29,Coolant,OUT,workshop,13,1316,1303,CH-2836
+2025-07-30,Oil Filter,OUT,workshop,10,1003,993,CH-5590
+2025-07-30,Battery,OUT,maintenance,8,1272,1264,CH-9799
+2025-07-30,Coolant,OUT,sale,15,1303,1288,CH-5745
+2025-07-30,Air Filter,OUT,workshop,4,1757,1753,CH-3637
+2025-07-31,Battery,OUT,maintenance,15,1264,1249,CH-8906
+2025-07-31,Coolant,OUT,sale,11,1288,1277,CH-5170
+2025-07-31,Fuel Pump,IN,purchase,14,1005,1019,INV-5446
+2025-07-31,Fuel Pump,OUT,workshop,11,1019,1008,CH-6065
+2025-08-01,Oil Filter,OUT,workshop,14,993,979,CH-3008
+2025-08-01,Battery,OUT,maintenance,2,1249,1247,CH-5604
+2025-08-01,Coolant,OUT,complaint,14,1277,1263,CH-4151
+2025-08-01,Air Filter,IN,purchase,38,1753,1791,INV-9392
+2025-08-01,Air Filter,OUT,workshop,13,1791,1778,CH-3430
+2025-08-01,Fuel Pump,OUT,workshop,13,1008,995,CH-7678
+2025-08-02,Oil Filter,IN,purchase,29,979,1008,INV-8580
+2025-08-02,Oil Filter,OUT,maintenance,9,1008,999,CH-7617
+2025-08-02,Battery,IN,purchase,32,1247,1279,INV-8453
+2025-08-02,Battery,OUT,workshop,3,1279,1276,CH-7503
+2025-08-02,Coolant,OUT,sale,6,1263,1257,CH-4282
+2025-08-02,Air Filter,IN,purchase,24,1778,1802,INV-6882
+2025-08-02,Fuel Pump,IN,purchase,36,995,1031,INV-9999
+2025-08-02,Fuel Pump,OUT,complaint,4,1031,1027,CH-1222
+2025-08-03,Oil Filter,OUT,maintenance,2,999,997,CH-5958
+2025-08-03,Battery,IN,purchase,30,1276,1306,INV-8937
+2025-08-03,Battery,OUT,sale,12,1306,1294,CH-7253
+2025-08-03,Coolant,OUT,sale,2,1257,1255,CH-6905
+2025-08-03,Fuel Pump,OUT,workshop,7,1027,1020,CH-9905
+2025-08-04,Air Filter,OUT,maintenance,12,1802,1790,CH-9283
+2025-08-04,Fuel Pump,OUT,workshop,1,1020,1019,CH-1161
+2025-08-05,Oil Filter,OUT,complaint,12,997,985,CH-3251
+2025-08-05,Coolant,OUT,complaint,5,1255,1250,CH-3028
+2025-08-05,Air Filter,OUT,sale,8,1790,1782,CH-7368
+2025-08-05,Fuel Pump,IN,purchase,35,1019,1054,INV-6873
+2025-08-06,Battery,OUT,maintenance,11,1294,1283,CH-2101
+2025-08-06,Coolant,IN,purchase,28,1250,1278,INV-3559
+2025-08-06,Coolant,OUT,workshop,9,1278,1269,CH-7807
+2025-08-06,Fuel Pump,IN,purchase,19,1054,1073,INV-9970
+2025-08-06,Fuel Pump,OUT,maintenance,7,1073,1066,CH-9278
+2025-08-07,Oil Filter,OUT,sale,6,985,979,CH-5396
+2025-08-07,Battery,OUT,complaint,3,1283,1280,CH-2770
+2025-08-07,Coolant,OUT,complaint,5,1269,1264,CH-4343
+2025-08-07,Air Filter,IN,purchase,48,1782,1830,INV-6977
+2025-08-07,Air Filter,OUT,workshop,14,1830,1816,CH-5243
+2025-08-08,Oil Filter,IN,purchase,43,979,1022,INV-8028
+2025-08-08,Oil Filter,OUT,workshop,1,1022,1021,CH-3800
+2025-08-08,Battery,OUT,complaint,11,1280,1269,CH-8436
+2025-08-08,Air Filter,OUT,workshop,7,1816,1809,CH-3285
+2025-08-08,Fuel Pump,IN,purchase,39,1066,1105,INV-1856
+2025-08-08,Fuel Pump,OUT,complaint,5,1105,1100,CH-7300
+2025-08-09,Battery,OUT,sale,14,1269,1255,CH-1940
+2025-08-09,Coolant,OUT,sale,11,1264,1253,CH-9423
+2025-08-09,Air Filter,OUT,workshop,11,1809,1798,CH-1632
+2025-08-09,Fuel Pump,OUT,maintenance,1,1100,1099,CH-3886
+2025-08-10,Battery,IN,purchase,28,1255,1283,INV-2609
+2025-08-10,Coolant,IN,purchase,19,1253,1272,INV-5887
+2025-08-10,Coolant,OUT,complaint,2,1272,1270,CH-6282
+2025-08-10,Fuel Pump,IN,purchase,20,1099,1119,INV-7280
+2025-08-10,Fuel Pump,OUT,complaint,6,1119,1113,CH-9617
+2025-08-11,Battery,OUT,complaint,11,1283,1272,CH-8337
+2025-08-11,Coolant,OUT,workshop,12,1270,1258,CH-5404
+2025-08-11,Fuel Pump,IN,purchase,50,1113,1163,INV-8871
+2025-08-11,Fuel Pump,OUT,sale,5,1163,1158,CH-6974
+2025-08-12,Battery,OUT,workshop,10,1272,1262,CH-5108
+2025-08-12,Air Filter,OUT,workshop,14,1798,1784,CH-8020
+2025-08-12,Fuel Pump,OUT,workshop,12,1158,1146,CH-3553
+2025-08-13,Oil Filter,OUT,workshop,15,1021,1006,CH-9058
+2025-08-13,Battery,OUT,sale,15,1262,1247,CH-7766
+2025-08-13,Coolant,OUT,maintenance,2,1258,1256,CH-8595
+2025-08-13,Air Filter,OUT,complaint,12,1784,1772,CH-6943
+2025-08-14,Oil Filter,OUT,workshop,8,1006,998,CH-1281
+2025-08-14,Battery,IN,purchase,19,1247,1266,INV-8417
+2025-08-14,Battery,OUT,sale,13,1266,1253,CH-5152
+2025-08-14,Coolant,IN,purchase,36,1256,1292,INV-1257
+2025-08-14,Coolant,OUT,sale,15,1292,1277,CH-4626
+2025-08-14,Fuel Pump,OUT,maintenance,1,1146,1145,CH-2871
+2025-08-15,Oil Filter,OUT,maintenance,8,998,990,CH-5825
+2025-08-15,Battery,OUT,sale,6,1253,1247,CH-6877
+2025-08-15,Coolant,OUT,maintenance,10,1277,1267,CH-1225
+2025-08-15,Air Filter,IN,purchase,32,1772,1804,INV-4077
+2025-08-15,Air Filter,OUT,maintenance,14,1804,1790,CH-2814
+2025-08-15,Fuel Pump,OUT,workshop,2,1145,1143,CH-2407
+2025-08-16,Oil Filter,OUT,maintenance,13,990,977,CH-2547
+2025-08-16,Battery,IN,purchase,11,1247,1258,INV-7092
+2025-08-16,Coolant,IN,purchase,36,1267,1303,INV-5316
+2025-08-16,Coolant,OUT,maintenance,15,1303,1288,CH-6257
+2025-08-16,Air Filter,OUT,sale,11,1790,1779,CH-7756
+2025-08-16,Fuel Pump,OUT,sale,7,1143,1136,CH-2225
+2025-08-17,Oil Filter,IN,purchase,16,977,993,INV-8966
+2025-08-17,Battery,OUT,sale,3,1258,1255,CH-5152
+2025-08-17,Coolant,IN,purchase,20,1288,1308,INV-5932
+2025-08-17,Coolant,OUT,maintenance,9,1308,1299,CH-2016
+2025-08-17,Fuel Pump,OUT,workshop,13,1136,1123,CH-8813
+2025-08-18,Oil Filter,IN,purchase,17,993,1010,INV-1832
+2025-08-18,Battery,IN,purchase,25,1255,1280,INV-8293
+2025-08-18,Battery,OUT,complaint,6,1280,1274,CH-8275
+2025-08-18,Coolant,OUT,workshop,9,1299,1290,CH-9375
+2025-08-18,Air Filter,OUT,workshop,4,1779,1775,CH-4187
+2025-08-18,Fuel Pump,IN,purchase,29,1123,1152,INV-5191
+2025-08-18,Fuel Pump,OUT,maintenance,14,1152,1138,CH-6228
+2025-08-19,Oil Filter,OUT,maintenance,3,1010,1007,CH-2016
+2025-08-19,Battery,IN,purchase,29,1274,1303,INV-1571
+2025-08-19,Battery,OUT,maintenance,12,1303,1291,CH-5150
+2025-08-19,Air Filter,IN,purchase,33,1775,1808,INV-5894
+2025-08-19,Air Filter,OUT,workshop,6,1808,1802,CH-6021
+2025-08-19,Fuel Pump,OUT,maintenance,2,1138,1136,CH-2227
+2025-08-20,Oil Filter,OUT,workshop,3,1007,1004,CH-9457
+2025-08-20,Battery,OUT,complaint,11,1291,1280,CH-2149
+2025-08-20,Air Filter,OUT,sale,13,1802,1789,CH-4917
+2025-08-20,Fuel Pump,OUT,complaint,3,1136,1133,CH-5528
+2025-08-21,Oil Filter,OUT,workshop,7,1004,997,CH-1596
+2025-08-21,Battery,OUT,maintenance,14,1280,1266,CH-3422
+2025-08-21,Coolant,IN,purchase,36,1290,1326,INV-2431
+2025-08-21,Coolant,OUT,maintenance,15,1326,1311,CH-8572
+2025-08-21,Air Filter,IN,purchase,36,1789,1825,INV-1865
+2025-08-21,Fuel Pump,IN,purchase,23,1133,1156,INV-3443
+2025-08-22,Oil Filter,OUT,sale,14,997,983,CH-2536
+2025-08-22,Battery,OUT,maintenance,12,1266,1254,CH-4007
+2025-08-22,Coolant,OUT,maintenance,1,1311,1310,CH-2212
+2025-08-22,Air Filter,IN,purchase,18,1825,1843,INV-1669
+2025-08-22,Fuel Pump,OUT,complaint,12,1156,1144,CH-2067
+2025-08-23,Oil Filter,OUT,maintenance,4,983,979,CH-5899
+2025-08-23,Battery,OUT,complaint,1,1254,1253,CH-4290
+2025-08-23,Coolant,OUT,complaint,7,1310,1303,CH-7827
+2025-08-23,Air Filter,OUT,complaint,3,1843,1840,CH-3922
+2025-08-24,Oil Filter,OUT,sale,13,979,966,CH-5816
+2025-08-24,Battery,OUT,workshop,9,1253,1244,CH-9082
+2025-08-24,Air Filter,IN,purchase,19,1840,1859,INV-9576
+2025-08-24,Air Filter,OUT,sale,13,1859,1846,CH-3461
+2025-08-25,Oil Filter,OUT,workshop,6,966,960,CH-6577
+2025-08-25,Air Filter,OUT,maintenance,7,1846,1839,CH-9495
+2025-08-25,Fuel Pump,OUT,workshop,6,1144,1138,CH-9767
+2025-08-26,Oil Filter,OUT,complaint,14,960,946,CH-2115
+2025-08-26,Battery,IN,purchase,42,1244,1286,INV-6637
+2025-08-26,Battery,OUT,sale,6,1286,1280,CH-5165
+2025-08-26,Coolant,OUT,workshop,7,1303,1296,CH-6377
+2025-08-26,Air Filter,OUT,maintenance,8,1839,1831,CH-7126
+2025-08-26,Fuel Pump,OUT,workshop,1,1138,1137,CH-3469
+2025-08-27,Battery,IN,purchase,34,1280,1314,INV-4831
+2025-08-27,Battery,OUT,workshop,2,1314,1312,CH-3474
+2025-08-27,Coolant,OUT,maintenance,13,1296,1283,CH-9361
+2025-08-27,Air Filter,OUT,maintenance,13,1831,1818,CH-9223
+2025-08-27,Fuel Pump,IN,purchase,14,1137,1151,INV-8379
+2025-08-27,Fuel Pump,OUT,workshop,15,1151,1136,CH-6812
+2025-08-28,Oil Filter,IN,purchase,38,946,984,INV-6230
+2025-08-28,Oil Filter,OUT,complaint,4,984,980,CH-6781
+2025-08-28,Battery,IN,purchase,32,1312,1344,INV-1291
+2025-08-28,Battery,OUT,sale,9,1344,1335,CH-7819
+2025-08-28,Coolant,OUT,workshop,15,1283,1268,CH-3797
+2025-08-28,Air Filter,IN,purchase,50,1818,1868,INV-9869
+2025-08-28,Air Filter,OUT,workshop,12,1868,1856,CH-8561
+2025-08-28,Fuel Pump,OUT,maintenance,14,1136,1122,CH-5147
+2025-08-29,Oil Filter,IN,purchase,31,980,1011,INV-1107
+2025-08-29,Air Filter,OUT,sale,9,1856,1847,CH-8490
+2025-08-29,Fuel Pump,IN,purchase,28,1122,1150,INV-6442
+2025-08-29,Fuel Pump,OUT,maintenance,13,1150,1137,CH-7833
+2025-08-30,Oil Filter,OUT,workshop,8,1011,1003,CH-6472
+2025-08-30,Battery,IN,purchase,43,1335,1378,INV-7036
+2025-08-30,Battery,OUT,sale,11,1378,1367,CH-6966
+2025-08-30,Coolant,OUT,sale,2,1268,1266,CH-3123
+2025-08-30,Fuel Pump,IN,purchase,13,1137,1150,INV-4775
+2025-08-31,Oil Filter,OUT,maintenance,12,1003,991,CH-7878
+2025-08-31,Battery,IN,purchase,34,1367,1401,INV-1550
+2025-08-31,Battery,OUT,complaint,2,1401,1399,CH-8405
+2025-08-31,Air Filter,OUT,complaint,11,1847,1836,CH-4080
+2025-08-31,Fuel Pump,IN,purchase,46,1150,1196,INV-2797
+2025-08-31,Fuel Pump,OUT,complaint,5,1196,1191,CH-9701
+2025-09-01,Oil Filter,IN,purchase,43,991,1034,INV-8550
+2025-09-01,Oil Filter,OUT,complaint,14,1034,1020,CH-1421
+2025-09-01,Coolant,IN,purchase,46,1266,1312,INV-7780
+2025-09-02,Oil Filter,OUT,sale,12,1020,1008,CH-3321
+2025-09-02,Battery,IN,purchase,11,1399,1410,INV-2178
+2025-09-02,Battery,OUT,complaint,12,1410,1398,CH-7806
+2025-09-02,Coolant,IN,purchase,16,1312,1328,INV-8575
+2025-09-02,Coolant,OUT,maintenance,7,1328,1321,CH-9263
+2025-09-02,Fuel Pump,IN,purchase,41,1191,1232,INV-4437
+2025-09-02,Fuel Pump,OUT,complaint,2,1232,1230,CH-7157
+2025-09-03,Oil Filter,IN,purchase,13,1008,1021,INV-1391
+2025-09-03,Oil Filter,OUT,complaint,15,1021,1006,CH-7622
+2025-09-03,Battery,OUT,workshop,1,1398,1397,CH-7565
+2025-09-03,Coolant,OUT,maintenance,9,1321,1312,CH-4834
+2025-09-03,Air Filter,IN,purchase,27,1836,1863,INV-5963
+2025-09-03,Air Filter,OUT,complaint,5,1863,1858,CH-5658
+2025-09-03,Fuel Pump,IN,purchase,31,1230,1261,INV-7622
+2025-09-03,Fuel Pump,OUT,sale,5,1261,1256,CH-1249
+2025-09-04,Battery,IN,purchase,13,1397,1410,INV-8536
+2025-09-04,Battery,OUT,complaint,5,1410,1405,CH-3675
+2025-09-04,Coolant,OUT,workshop,2,1312,1310,CH-3180
+2025-09-04,Air Filter,OUT,maintenance,3,1858,1855,CH-5499
+2025-09-04,Fuel Pump,IN,purchase,28,1256,1284,INV-9951
+2025-09-05,Oil Filter,OUT,workshop,7,1006,999,CH-2553
+2025-09-05,Air Filter,OUT,maintenance,12,1855,1843,CH-8513
+2025-09-05,Fuel Pump,IN,purchase,19,1284,1303,INV-8156
+2025-09-05,Fuel Pump,OUT,maintenance,12,1303,1291,CH-8579
+2025-09-06,Oil Filter,OUT,complaint,13,999,986,CH-3848
+2025-09-06,Coolant,OUT,maintenance,6,1310,1304,CH-4820
+2025-09-06,Air Filter,OUT,workshop,7,1843,1836,CH-2699
+2025-09-06,Fuel Pump,IN,purchase,11,1291,1302,INV-7839
+2025-09-06,Fuel Pump,OUT,complaint,9,1302,1293,CH-8680
+2025-09-07,Oil Filter,IN,purchase,35,986,1021,INV-8832
+2025-09-07,Oil Filter,OUT,sale,8,1021,1013,CH-9997
+2025-09-07,Battery,IN,purchase,25,1405,1430,INV-8468
+2025-09-07,Battery,OUT,complaint,13,1430,1417,CH-4336
+2025-09-07,Coolant,IN,purchase,40,1304,1344,INV-9777
+2025-09-07,Coolant,OUT,sale,1,1344,1343,CH-7270
+2025-09-07,Air Filter,IN,purchase,21,1836,1857,INV-7950
+2025-09-08,Battery,OUT,workshop,15,1417,1402,CH-7367
+2025-09-08,Air Filter,OUT,workshop,5,1857,1852,CH-8056
+2025-09-08,Fuel Pump,OUT,maintenance,8,1293,1285,CH-4870
+2025-09-09,Oil Filter,OUT,maintenance,8,1013,1005,CH-3713
+2025-09-09,Battery,OUT,maintenance,15,1402,1387,CH-7311
+2025-09-09,Coolant,IN,purchase,49,1343,1392,INV-7196
+2025-09-09,Coolant,OUT,workshop,9,1392,1383,CH-3591
+2025-09-09,Fuel Pump,IN,purchase,44,1285,1329,INV-5296
+2025-09-09,Fuel Pump,OUT,workshop,1,1329,1328,CH-6871
+2025-09-10,Oil Filter,OUT,workshop,12,1005,993,CH-9034
+2025-09-10,Battery,OUT,workshop,3,1387,1384,CH-9547
+2025-09-10,Coolant,OUT,sale,13,1383,1370,CH-7453
+2025-09-10,Air Filter,OUT,complaint,1,1852,1851,CH-6477
+2025-09-11,Battery,IN,purchase,34,1384,1418,INV-8882
+2025-09-11,Air Filter,OUT,maintenance,9,1851,1842,CH-2844
+2025-09-11,Fuel Pump,OUT,workshop,7,1328,1321,CH-7609
+2025-09-12,Oil Filter,IN,purchase,49,993,1042,INV-8660
+2025-09-12,Battery,IN,purchase,30,1418,1448,INV-2342
+2025-09-12,Battery,OUT,complaint,10,1448,1438,CH-8082
+2025-09-12,Coolant,OUT,complaint,10,1370,1360,CH-5704
+2025-09-13,Oil Filter,OUT,sale,11,1042,1031,CH-4225
+2025-09-13,Air Filter,OUT,maintenance,1,1842,1841,CH-3451
+2025-09-13,Fuel Pump,OUT,complaint,8,1321,1313,CH-6894
+2025-09-14,Oil Filter,IN,purchase,19,1031,1050,INV-3136
+2025-09-14,Oil Filter,OUT,workshop,15,1050,1035,CH-3133
+2025-09-14,Coolant,OUT,maintenance,10,1360,1350,CH-7415
+2025-09-14,Fuel Pump,OUT,workshop,7,1313,1306,CH-3185
+2025-09-15,Oil Filter,OUT,maintenance,14,1035,1021,CH-8594
+2025-09-15,Battery,IN,purchase,50,1438,1488,INV-9526
+2025-09-15,Coolant,OUT,workshop,8,1350,1342,CH-9694
+2025-09-15,Fuel Pump,IN,purchase,39,1306,1345,INV-4936
+2025-09-15,Fuel Pump,OUT,complaint,15,1345,1330,CH-7091
+2025-09-16,Oil Filter,IN,purchase,37,1021,1058,INV-2071
+2025-09-16,Oil Filter,OUT,workshop,10,1058,1048,CH-4181
+2025-09-16,Coolant,IN,purchase,25,1342,1367,INV-9610
+2025-09-16,Coolant,OUT,maintenance,10,1367,1357,CH-4122
+2025-09-16,Air Filter,OUT,complaint,13,1841,1828,CH-7569
+2025-09-16,Fuel Pump,IN,purchase,28,1330,1358,INV-8415
+2025-09-16,Fuel Pump,OUT,workshop,6,1358,1352,CH-1511
+2025-09-17,Oil Filter,IN,purchase,17,1048,1065,INV-6068
+2025-09-17,Oil Filter,OUT,complaint,6,1065,1059,CH-5758
+2025-09-17,Battery,OUT,complaint,5,1488,1483,CH-5990
+2025-09-17,Coolant,OUT,maintenance,4,1357,1353,CH-9182
+2025-09-17,Fuel Pump,IN,purchase,37,1352,1389,INV-2778
+2025-09-17,Fuel Pump,OUT,sale,3,1389,1386,CH-8488
+2025-09-18,Oil Filter,IN,purchase,10,1059,1069,INV-9906
+2025-09-18,Oil Filter,OUT,workshop,11,1069,1058,CH-3237
+2025-09-18,Battery,IN,purchase,11,1483,1494,INV-9680
+2025-09-18,Battery,OUT,workshop,7,1494,1487,CH-7588
+2025-09-18,Coolant,OUT,workshop,8,1353,1345,CH-1004
+2025-09-18,Air Filter,OUT,workshop,12,1828,1816,CH-1785
+2025-09-18,Fuel Pump,IN,purchase,27,1386,1413,INV-8226
+2025-09-18,Fuel Pump,OUT,workshop,5,1413,1408,CH-8526
+2025-09-19,Oil Filter,OUT,maintenance,15,1058,1043,CH-6507
+2025-09-19,Battery,OUT,complaint,11,1487,1476,CH-9339
+2025-09-19,Coolant,OUT,workshop,11,1345,1334,CH-8534
+2025-09-19,Air Filter,OUT,sale,3,1816,1813,CH-8032
+2025-09-19,Fuel Pump,IN,purchase,39,1408,1447,INV-7844
+2025-09-19,Fuel Pump,OUT,complaint,13,1447,1434,CH-1887
+2025-09-20,Oil Filter,OUT,sale,4,1043,1039,CH-1906
+2025-09-20,Battery,OUT,workshop,13,1476,1463,CH-6872
+2025-09-20,Coolant,OUT,workshop,6,1334,1328,CH-2001
+2025-09-20,Fuel Pump,OUT,workshop,3,1434,1431,CH-4615
+2025-09-21,Battery,IN,purchase,25,1463,1488,INV-5575
+2025-09-21,Battery,OUT,sale,6,1488,1482,CH-6622
+2025-09-21,Air Filter,OUT,maintenance,14,1813,1799,CH-8030
+2025-09-21,Fuel Pump,IN,purchase,19,1431,1450,INV-4271
+2025-09-21,Fuel Pump,OUT,maintenance,14,1450,1436,CH-4540
+2025-09-22,Oil Filter,IN,purchase,18,1039,1057,INV-3434
+2025-09-22,Battery,IN,purchase,10,1482,1492,INV-3400
+2025-09-22,Battery,OUT,workshop,7,1492,1485,CH-3950
+2025-09-22,Coolant,IN,purchase,14,1328,1342,INV-5045
+2025-09-22,Coolant,OUT,workshop,7,1342,1335,CH-5970
+2025-09-22,Fuel Pump,OUT,workshop,13,1436,1423,CH-5810
+2025-09-23,Oil Filter,OUT,maintenance,13,1057,1044,CH-3537
+2025-09-23,Battery,IN,purchase,31,1485,1516,INV-4718
+2025-09-23,Coolant,OUT,sale,10,1335,1325,CH-7218
+2025-09-23,Air Filter,OUT,sale,11,1799,1788,CH-7590
+2025-09-23,Fuel Pump,OUT,maintenance,14,1423,1409,CH-7592
+2025-09-24,Oil Filter,OUT,sale,4,1044,1040,CH-9850
+2025-09-24,Battery,OUT,workshop,1,1516,1515,CH-7142
+2025-09-24,Coolant,OUT,complaint,1,1325,1324,CH-1926
+2025-09-24,Air Filter,IN,purchase,36,1788,1824,INV-4304
+2025-09-24,Fuel Pump,OUT,workshop,7,1409,1402,CH-2908
+2025-09-25,Oil Filter,IN,purchase,14,1040,1054,INV-4479
+2025-09-25,Oil Filter,OUT,sale,10,1054,1044,CH-1495
+2025-09-25,Battery,OUT,maintenance,6,1515,1509,CH-5092
+2025-09-25,Coolant,IN,purchase,29,1324,1353,INV-8000
+2025-09-25,Coolant,OUT,sale,7,1353,1346,CH-2512
+2025-09-26,Oil Filter,OUT,sale,11,1044,1033,CH-5727
+2025-09-26,Battery,IN,purchase,45,1509,1554,INV-6421
+2025-09-26,Battery,OUT,maintenance,1,1554,1553,CH-9126
+2025-09-26,Coolant,OUT,maintenance,12,1346,1334,CH-5258
+2025-09-26,Air Filter,OUT,sale,13,1824,1811,CH-7736
+2025-09-27,Oil Filter,OUT,complaint,1,1033,1032,CH-8303
+2025-09-27,Air Filter,OUT,sale,15,1811,1796,CH-2165
+2025-09-27,Fuel Pump,IN,purchase,50,1402,1452,INV-9881
+2025-09-28,Oil Filter,IN,purchase,14,1032,1046,INV-4835
+2025-09-28,Oil Filter,OUT,workshop,13,1046,1033,CH-6357
+2025-09-28,Battery,IN,purchase,17,1553,1570,INV-1012
+2025-09-28,Battery,OUT,sale,7,1570,1563,CH-3943
+2025-09-28,Coolant,OUT,maintenance,9,1334,1325,CH-9632
+2025-09-28,Air Filter,OUT,complaint,8,1796,1788,CH-6883
+2025-09-28,Fuel Pump,OUT,sale,3,1452,1449,CH-1132
+2025-09-29,Oil Filter,OUT,sale,5,1033,1028,CH-9465
+2025-09-29,Battery,OUT,workshop,9,1563,1554,CH-4176
+2025-09-29,Air Filter,OUT,sale,13,1788,1775,CH-6159
+2025-09-29,Fuel Pump,IN,purchase,29,1449,1478,INV-5613
+2025-09-30,Oil Filter,OUT,workshop,15,1028,1013,CH-4086
+2025-09-30,Battery,IN,purchase,20,1554,1574,INV-3512
+2025-09-30,Battery,OUT,maintenance,5,1574,1569,CH-7827
+2025-09-30,Coolant,OUT,complaint,9,1325,1316,CH-6042
+2025-09-30,Air Filter,OUT,workshop,11,1775,1764,CH-8759
+2025-10-01,Oil Filter,OUT,complaint,12,1013,1001,CH-2534
+2025-10-01,Coolant,OUT,sale,9,1316,1307,CH-9699
+2025-10-01,Air Filter,IN,purchase,40,1764,1804,INV-2280
+2025-10-01,Fuel Pump,OUT,complaint,2,1478,1476,CH-6836
+2025-10-02,Oil Filter,OUT,complaint,11,1001,990,CH-5593
+2025-10-02,Air Filter,IN,purchase,38,1804,1842,INV-7098
+2025-10-02,Fuel Pump,OUT,workshop,9,1476,1467,CH-6361
+2025-10-03,Oil Filter,OUT,maintenance,10,990,980,CH-9179
+2025-10-03,Coolant,IN,purchase,41,1307,1348,INV-4315
+2025-10-03,Coolant,OUT,workshop,4,1348,1344,CH-9357
+2025-10-03,Fuel Pump,IN,purchase,11,1467,1478,INV-3054
+2025-10-03,Fuel Pump,OUT,complaint,5,1478,1473,CH-9060
+2025-10-04,Oil Filter,OUT,complaint,7,980,973,CH-4435
+2025-10-04,Battery,OUT,complaint,6,1569,1563,CH-1574
+2025-10-04,Coolant,OUT,complaint,11,1344,1333,CH-6825
+2025-10-04,Air Filter,IN,purchase,11,1842,1853,INV-9857
+2025-10-04,Air Filter,OUT,sale,15,1853,1838,CH-8370
+2025-10-04,Fuel Pump,OUT,workshop,9,1473,1464,CH-7079
+2025-10-05,Oil Filter,OUT,sale,13,973,960,CH-4250
+2025-10-05,Battery,OUT,complaint,3,1563,1560,CH-5276
+2025-10-05,Coolant,OUT,maintenance,13,1333,1320,CH-1815
+2025-10-05,Air Filter,IN,purchase,18,1838,1856,INV-5397
+2025-10-05,Air Filter,OUT,workshop,3,1856,1853,CH-2705
+2025-10-06,Oil Filter,IN,purchase,22,960,982,INV-9875
+2025-10-06,Battery,IN,purchase,39,1560,1599,INV-7659
+2025-10-06,Battery,OUT,complaint,14,1599,1585,CH-7546
+2025-10-06,Coolant,OUT,sale,6,1320,1314,CH-4583
+2025-10-06,Air Filter,IN,purchase,37,1853,1890,INV-2832
+2025-10-06,Air Filter,OUT,complaint,11,1890,1879,CH-8739
+2025-10-06,Fuel Pump,OUT,maintenance,2,1464,1462,CH-7224
+2025-10-07,Oil Filter,OUT,workshop,14,982,968,CH-4627
+2025-10-07,Coolant,OUT,maintenance,12,1314,1302,CH-9676
+2025-10-07,Air Filter,OUT,complaint,3,1879,1876,CH-5173
+2025-10-07,Fuel Pump,OUT,maintenance,9,1462,1453,CH-2520
+2025-10-08,Battery,IN,purchase,18,1585,1603,INV-5077
+2025-10-08,Battery,OUT,workshop,15,1603,1588,CH-5470
+2025-10-08,Coolant,OUT,complaint,13,1302,1289,CH-2016
+2025-10-08,Air Filter,OUT,sale,3,1876,1873,CH-9252
+2025-10-08,Fuel Pump,OUT,sale,12,1453,1441,CH-9528
+2025-10-09,Battery,IN,purchase,40,1588,1628,INV-6466
+2025-10-09,Battery,OUT,workshop,9,1628,1619,CH-9815
+2025-10-09,Coolant,OUT,complaint,10,1289,1279,CH-1385
+2025-10-09,Air Filter,OUT,complaint,1,1873,1872,CH-2618
+2025-10-09,Fuel Pump,OUT,sale,4,1441,1437,CH-9814
+2025-10-10,Oil Filter,OUT,workshop,5,968,963,CH-5537
+2025-10-10,Battery,OUT,complaint,14,1619,1605,CH-7005
+2025-10-10,Coolant,OUT,sale,8,1279,1271,CH-5152
+2025-10-10,Fuel Pump,IN,purchase,23,1437,1460,INV-5563
+2025-10-10,Fuel Pump,OUT,complaint,2,1460,1458,CH-2287
+2025-10-11,Oil Filter,OUT,maintenance,9,963,954,CH-8356
+2025-10-11,Coolant,IN,purchase,18,1271,1289,INV-2083
+2025-10-11,Air Filter,OUT,maintenance,5,1872,1867,CH-6364
+2025-10-11,Fuel Pump,OUT,workshop,5,1458,1453,CH-2296
+2025-10-12,Oil Filter,OUT,maintenance,3,954,951,CH-9527
+2025-10-12,Coolant,OUT,workshop,10,1289,1279,CH-6030
+2025-10-13,Oil Filter,IN,purchase,36,951,987,INV-5314
+2025-10-13,Oil Filter,OUT,workshop,11,987,976,CH-3955
+2025-10-13,Battery,IN,purchase,10,1605,1615,INV-9179
+2025-10-13,Battery,OUT,maintenance,8,1615,1607,CH-7152
+2025-10-13,Air Filter,OUT,maintenance,2,1867,1865,CH-5911
+2025-10-13,Fuel Pump,OUT,complaint,2,1453,1451,CH-9974
+2025-10-14,Oil Filter,OUT,complaint,7,976,969,CH-5111
+2025-10-14,Battery,OUT,sale,7,1607,1600,CH-1305
+2025-10-14,Coolant,OUT,workshop,1,1279,1278,CH-1188
+2025-10-14,Air Filter,IN,purchase,13,1865,1878,INV-1614
+2025-10-14,Air Filter,OUT,sale,11,1878,1867,CH-9982
+2025-10-15,Oil Filter,OUT,workshop,7,969,962,CH-1622
+2025-10-15,Battery,OUT,maintenance,2,1600,1598,CH-3626
+2025-10-15,Coolant,OUT,workshop,4,1278,1274,CH-5056
+2025-10-15,Air Filter,OUT,sale,1,1867,1866,CH-6635
+2025-10-15,Fuel Pump,OUT,complaint,15,1451,1436,CH-1175
+2025-10-16,Oil Filter,OUT,complaint,6,962,956,CH-2624
+2025-10-16,Battery,OUT,complaint,13,1598,1585,CH-2293
+2025-10-16,Coolant,IN,purchase,16,1274,1290,INV-2489
+2025-10-16,Air Filter,IN,purchase,21,1866,1887,INV-6110
+2025-10-16,Fuel Pump,OUT,workshop,3,1436,1433,CH-8473
+2025-10-17,Oil Filter,OUT,maintenance,4,956,952,CH-1016
+2025-10-17,Air Filter,OUT,maintenance,12,1887,1875,CH-2527
+2025-10-17,Fuel Pump,OUT,maintenance,14,1433,1419,CH-7343
+2025-10-18,Oil Filter,OUT,workshop,10,952,942,CH-9738
+2025-10-18,Coolant,IN,purchase,27,1290,1317,INV-2152
+2025-10-18,Air Filter,OUT,complaint,7,1875,1868,CH-1320
+2025-10-18,Fuel Pump,OUT,sale,6,1419,1413,CH-2646
+2025-10-19,Air Filter,OUT,workshop,15,1868,1853,CH-3660
+2025-10-19,Fuel Pump,OUT,complaint,7,1413,1406,CH-3851
+2025-10-20,Oil Filter,OUT,sale,4,942,938,CH-5937
+2025-10-20,Coolant,IN,purchase,41,1317,1358,INV-7851
+2025-10-20,Coolant,OUT,workshop,9,1358,1349,CH-5914
+2025-10-20,Air Filter,OUT,complaint,4,1853,1849,CH-1304
+2025-10-20,Fuel Pump,OUT,maintenance,11,1406,1395,CH-1264
+2025-10-21,Battery,OUT,sale,1,1585,1584,CH-9118
+2025-10-21,Coolant,IN,purchase,32,1349,1381,INV-1028
+2025-10-21,Coolant,OUT,sale,13,1381,1368,CH-5902
+2025-10-21,Air Filter,OUT,complaint,1,1849,1848,CH-9119
+2025-10-21,Fuel Pump,IN,purchase,44,1395,1439,INV-4025
+2025-10-21,Fuel Pump,OUT,maintenance,6,1439,1433,CH-4882
+2025-10-22,Oil Filter,OUT,sale,4,938,934,CH-3472
+2025-10-22,Battery,IN,purchase,10,1584,1594,INV-3820
+2025-10-22,Battery,OUT,maintenance,4,1594,1590,CH-3217
+2025-10-22,Coolant,OUT,complaint,8,1368,1360,CH-7315
+2025-10-22,Fuel Pump,OUT,complaint,7,1433,1426,CH-3735
+2025-10-23,Oil Filter,OUT,maintenance,13,934,921,CH-7980
+2025-10-23,Coolant,IN,purchase,48,1360,1408,INV-5211
+2025-10-23,Coolant,OUT,sale,13,1408,1395,CH-5959
+2025-10-23,Air Filter,IN,purchase,10,1848,1858,INV-2439
+2025-10-23,Air Filter,OUT,workshop,1,1858,1857,CH-6493
+2025-10-23,Fuel Pump,OUT,complaint,15,1426,1411,CH-3955
+2025-10-24,Oil Filter,OUT,sale,9,921,912,CH-8100
+2025-10-24,Battery,OUT,sale,10,1590,1580,CH-7863
+2025-10-24,Air Filter,OUT,workshop,13,1857,1844,CH-2240
+2025-10-24,Fuel Pump,IN,purchase,33,1411,1444,INV-9362
+2025-10-24,Fuel Pump,OUT,sale,5,1444,1439,CH-6689
+2025-10-25,Oil Filter,OUT,maintenance,2,912,910,CH-5331
+2025-10-25,Battery,OUT,workshop,1,1580,1579,CH-5500
+2025-10-25,Coolant,OUT,sale,12,1395,1383,CH-3309
+2025-10-25,Air Filter,OUT,workshop,3,1844,1841,CH-8742
+2025-10-25,Fuel Pump,OUT,workshop,13,1439,1426,CH-9443
+2025-10-26,Oil Filter,OUT,maintenance,6,910,904,CH-4912
+2025-10-26,Battery,IN,purchase,28,1579,1607,INV-9857
+2025-10-26,Battery,OUT,workshop,14,1607,1593,CH-7888
+2025-10-26,Coolant,IN,purchase,47,1383,1430,INV-7885
+2025-10-26,Coolant,OUT,maintenance,9,1430,1421,CH-1212
+2025-10-26,Air Filter,IN,purchase,47,1841,1888,INV-5510
+2025-10-27,Oil Filter,OUT,workshop,4,904,900,CH-1002
+2025-10-27,Battery,IN,purchase,18,1593,1611,INV-2518
+2025-10-27,Battery,OUT,workshop,7,1611,1604,CH-7285
+2025-10-27,Air Filter,OUT,complaint,15,1888,1873,CH-4932
+2025-10-27,Fuel Pump,OUT,sale,4,1426,1422,CH-9145
+2025-10-28,Battery,IN,purchase,13,1604,1617,INV-8844
+2025-10-28,Battery,OUT,maintenance,7,1617,1610,CH-9355
+2025-10-28,Coolant,OUT,workshop,5,1421,1416,CH-5548
+2025-10-28,Air Filter,IN,purchase,20,1873,1893,INV-1470
+2025-10-28,Air Filter,OUT,workshop,4,1893,1889,CH-8162
+2025-10-28,Fuel Pump,IN,purchase,23,1422,1445,INV-1480
+2025-10-29,Oil Filter,OUT,workshop,4,900,896,CH-7331
+2025-10-29,Battery,OUT,complaint,7,1610,1603,CH-4874
+2025-10-29,Coolant,OUT,sale,12,1416,1404,CH-6880
+2025-10-29,Fuel Pump,OUT,workshop,9,1445,1436,CH-8752
+2025-10-30,Battery,IN,purchase,33,1603,1636,INV-3815
+2025-10-30,Battery,OUT,sale,14,1636,1622,CH-3263
+2025-10-30,Coolant,IN,purchase,28,1404,1432,INV-6029
+2025-10-30,Coolant,OUT,maintenance,7,1432,1425,CH-2115
+2025-10-30,Fuel Pump,OUT,maintenance,10,1436,1426,CH-1241
+2025-10-31,Oil Filter,OUT,maintenance,8,896,888,CH-9841
+2025-10-31,Battery,OUT,complaint,5,1622,1617,CH-3956
+2025-10-31,Coolant,OUT,complaint,3,1425,1422,CH-4180
+2025-11-01,Oil Filter,OUT,sale,15,888,873,CH-5893
+2025-11-01,Battery,OUT,complaint,1,1617,1616,CH-1208
+2025-11-01,Coolant,IN,purchase,36,1422,1458,INV-6008
+2025-11-01,Coolant,OUT,maintenance,14,1458,1444,CH-9750
+2025-11-01,Air Filter,OUT,maintenance,14,1889,1875,CH-3866
+2025-11-01,Fuel Pump,OUT,maintenance,15,1426,1411,CH-7673
+2025-11-02,Air Filter,OUT,maintenance,8,1875,1867,CH-6688
+2025-11-02,Fuel Pump,IN,purchase,16,1411,1427,INV-5666
+2025-11-03,Oil Filter,OUT,sale,15,873,858,CH-2218
+2025-11-03,Battery,OUT,maintenance,7,1616,1609,CH-7928
+2025-11-03,Air Filter,OUT,complaint,4,1867,1863,CH-3545
+2025-11-04,Oil Filter,IN,purchase,25,858,883,INV-2129
+2025-11-04,Oil Filter,OUT,workshop,6,883,877,CH-5306
+2025-11-04,Battery,IN,purchase,31,1609,1640,INV-3913
+2025-11-04,Battery,OUT,workshop,1,1640,1639,CH-5113
+2025-11-04,Coolant,OUT,complaint,4,1444,1440,CH-4153
+2025-11-04,Fuel Pump,OUT,complaint,9,1427,1418,CH-3680
+2025-11-05,Oil Filter,OUT,complaint,1,877,876,CH-3982
+2025-11-05,Coolant,IN,purchase,22,1440,1462,INV-7968
+2025-11-05,Coolant,OUT,workshop,1,1462,1461,CH-3172
+2025-11-05,Air Filter,IN,purchase,15,1863,1878,INV-9268
+2025-11-05,Fuel Pump,IN,purchase,20,1418,1438,INV-2530
+2025-11-05,Fuel Pump,OUT,sale,5,1438,1433,CH-9916
+2025-11-06,Oil Filter,IN,purchase,33,876,909,INV-7818
+2025-11-06,Coolant,OUT,maintenance,8,1461,1453,CH-3172
+2025-11-06,Fuel Pump,IN,purchase,27,1433,1460,INV-7208
+2025-11-06,Fuel Pump,OUT,complaint,15,1460,1445,CH-7640
+2025-11-07,Oil Filter,IN,purchase,34,909,943,INV-2037
+2025-11-07,Oil Filter,OUT,complaint,7,943,936,CH-6595
+2025-11-07,Battery,IN,purchase,50,1639,1689,INV-3105
+2025-11-07,Battery,OUT,maintenance,4,1689,1685,CH-7167
+2025-11-07,Air Filter,OUT,workshop,12,1878,1866,CH-8757
+2025-11-07,Fuel Pump,IN,purchase,41,1445,1486,INV-1552
+2025-11-07,Fuel Pump,OUT,sale,15,1486,1471,CH-1637
+2025-11-08,Oil Filter,OUT,maintenance,2,936,934,CH-5434
+2025-11-08,Coolant,OUT,maintenance,15,1453,1438,CH-4605
+2025-11-08,Air Filter,IN,purchase,10,1866,1876,INV-2655
+2025-11-08,Fuel Pump,OUT,maintenance,10,1471,1461,CH-7478
+2025-11-09,Battery,OUT,complaint,10,1685,1675,CH-2780
+2025-11-09,Coolant,OUT,maintenance,5,1438,1433,CH-5482
+2025-11-09,Air Filter,IN,purchase,42,1876,1918,INV-6143
+2025-11-09,Air Filter,OUT,complaint,10,1918,1908,CH-1164
+2025-11-09,Fuel Pump,OUT,complaint,3,1461,1458,CH-7382
+2025-11-10,Oil Filter,OUT,maintenance,3,934,931,CH-9168
+2025-11-10,Battery,OUT,sale,4,1675,1671,CH-6832
+2025-11-10,Coolant,OUT,workshop,15,1433,1418,CH-8077
+2025-11-10,Air Filter,IN,purchase,44,1908,1952,INV-5954
+2025-11-10,Air Filter,OUT,sale,14,1952,1938,CH-8902
+2025-11-11,Oil Filter,OUT,complaint,14,931,917,CH-7212
+2025-11-11,Battery,OUT,maintenance,5,1671,1666,CH-1640
+2025-11-11,Air Filter,IN,purchase,36,1938,1974,INV-8765
+2025-11-11,Air Filter,OUT,complaint,1,1974,1973,CH-1489
+2025-11-11,Fuel Pump,OUT,maintenance,3,1458,1455,CH-1801
+2025-11-12,Oil Filter,IN,purchase,50,917,967,INV-9052
+2025-11-12,Battery,IN,purchase,17,1666,1683,INV-9011
+2025-11-12,Battery,OUT,workshop,6,1683,1677,CH-3957
+2025-11-12,Coolant,IN,purchase,31,1418,1449,INV-4656
+2025-11-12,Air Filter,OUT,sale,14,1973,1959,CH-2912
+2025-11-13,Oil Filter,OUT,complaint,12,967,955,CH-2327
+2025-11-13,Battery,OUT,complaint,5,1677,1672,CH-1824
+2025-11-13,Air Filter,OUT,workshop,1,1959,1958,CH-1412
+2025-11-13,Fuel Pump,OUT,workshop,13,1455,1442,CH-3598
+2025-11-14,Oil Filter,IN,purchase,17,955,972,INV-3557
+2025-11-14,Oil Filter,OUT,maintenance,8,972,964,CH-3807
+2025-11-14,Battery,IN,purchase,10,1672,1682,INV-8977
+2025-11-14,Battery,OUT,maintenance,5,1682,1677,CH-3479
+2025-11-14,Coolant,IN,purchase,35,1449,1484,INV-1009
+2025-11-14,Coolant,OUT,complaint,3,1484,1481,CH-3070
+2025-11-14,Fuel Pump,OUT,workshop,4,1442,1438,CH-9037
+2025-11-15,Oil Filter,OUT,workshop,5,964,959,CH-3981
+2025-11-15,Battery,IN,purchase,35,1677,1712,INV-5984
+2025-11-15,Battery,OUT,complaint,8,1712,1704,CH-9687
+2025-11-15,Coolant,OUT,workshop,6,1481,1475,CH-3410
+2025-11-15,Air Filter,OUT,workshop,5,1958,1953,CH-6743
+2025-11-15,Fuel Pump,OUT,sale,15,1438,1423,CH-7072
+2025-11-16,Battery,OUT,complaint,9,1704,1695,CH-4502
+2025-11-16,Air Filter,OUT,maintenance,15,1953,1938,CH-5075
+2025-11-16,Fuel Pump,OUT,sale,13,1423,1410,CH-2129
+2025-11-17,Oil Filter,OUT,sale,3,959,956,CH-4709
+2025-11-17,Battery,IN,purchase,17,1695,1712,INV-3552
+2025-11-17,Battery,OUT,complaint,14,1712,1698,CH-7710
+2025-11-17,Coolant,OUT,workshop,3,1475,1472,CH-8246
+2025-11-17,Air Filter,OUT,sale,6,1938,1932,CH-8625
+2025-11-17,Fuel Pump,IN,purchase,25,1410,1435,INV-1284
+2025-11-17,Fuel Pump,OUT,sale,5,1435,1430,CH-4126
+2025-11-18,Oil Filter,IN,purchase,30,956,986,INV-3995
+2025-11-18,Oil Filter,OUT,sale,10,986,976,CH-3095
+2025-11-18,Battery,IN,purchase,25,1698,1723,INV-3064
+2025-11-18,Battery,OUT,complaint,5,1723,1718,CH-5669
+2025-11-18,Coolant,IN,purchase,25,1472,1497,INV-8764
+2025-11-18,Air Filter,OUT,complaint,3,1932,1929,CH-1613
+2025-11-18,Fuel Pump,OUT,sale,8,1430,1422,CH-4493
+2025-11-19,Oil Filter,OUT,maintenance,14,976,962,CH-1651
+2025-11-19,Battery,IN,purchase,38,1718,1756,INV-8058
+2025-11-19,Coolant,OUT,sale,8,1497,1489,CH-7922
+2025-11-19,Fuel Pump,IN,purchase,15,1422,1437,INV-8600
+2025-11-20,Oil Filter,OUT,maintenance,14,962,948,CH-5664
+2025-11-20,Battery,OUT,sale,13,1756,1743,CH-6582
+2025-11-20,Coolant,IN,purchase,31,1489,1520,INV-3311
+2025-11-20,Coolant,OUT,maintenance,5,1520,1515,CH-3534
+2025-11-20,Air Filter,OUT,complaint,1,1929,1928,CH-2346
+2025-11-21,Coolant,IN,purchase,13,1515,1528,INV-4469
+2025-11-21,Coolant,OUT,maintenance,1,1528,1527,CH-1193
+2025-11-21,Air Filter,OUT,complaint,10,1928,1918,CH-4568
+2025-11-21,Fuel Pump,OUT,maintenance,9,1437,1428,CH-8377
+2025-11-22,Oil Filter,IN,purchase,44,948,992,INV-2227
+2025-11-22,Oil Filter,OUT,workshop,7,992,985,CH-5320
+2025-11-22,Battery,OUT,workshop,8,1743,1735,CH-2619
+2025-11-22,Coolant,OUT,workshop,11,1527,1516,CH-6641
+2025-11-22,Air Filter,OUT,complaint,11,1918,1907,CH-1678
+2025-11-23,Oil Filter,OUT,complaint,5,985,980,CH-7525
+2025-11-23,Coolant,OUT,workshop,9,1516,1507,CH-5098
+2025-11-23,Air Filter,IN,purchase,30,1907,1937,INV-7663
+2025-11-23,Air Filter,OUT,complaint,10,1937,1927,CH-2367
+2025-11-24,Battery,OUT,sale,10,1735,1725,CH-3178
+2025-11-24,Coolant,IN,purchase,39,1507,1546,INV-6861
+2025-11-24,Coolant,OUT,sale,5,1546,1541,CH-4587
+2025-11-24,Air Filter,IN,purchase,19,1927,1946,INV-9189
+2025-11-24,Air Filter,OUT,sale,12,1946,1934,CH-9437
+2025-11-24,Fuel Pump,OUT,complaint,11,1428,1417,CH-4488
+2025-11-25,Oil Filter,IN,purchase,11,980,991,INV-2027
+2025-11-25,Oil Filter,OUT,workshop,2,991,989,CH-1620
+2025-11-25,Battery,OUT,workshop,8,1725,1717,CH-3717
+2025-11-25,Air Filter,IN,purchase,30,1934,1964,INV-1179
+2025-11-25,Air Filter,OUT,maintenance,14,1964,1950,CH-8725
+2025-11-26,Oil Filter,OUT,sale,11,989,978,CH-5846
+2025-11-26,Battery,IN,purchase,44,1717,1761,INV-5529
+2025-11-26,Battery,OUT,complaint,2,1761,1759,CH-9953
+2025-11-26,Coolant,OUT,complaint,6,1541,1535,CH-9778
+2025-11-26,Fuel Pump,IN,purchase,28,1417,1445,INV-9177
+2025-11-27,Oil Filter,OUT,workshop,1,978,977,CH-5665
+2025-11-27,Battery,OUT,workshop,13,1759,1746,CH-4305
+2025-11-27,Coolant,OUT,complaint,7,1535,1528,CH-9362
+2025-11-27,Air Filter,OUT,sale,5,1950,1945,CH-2067
+2025-11-27,Fuel Pump,OUT,complaint,5,1445,1440,CH-3121
+2025-11-28,Oil Filter,IN,purchase,39,977,1016,INV-9906
+2025-11-28,Oil Filter,OUT,complaint,3,1016,1013,CH-6410
+2025-11-28,Coolant,IN,purchase,13,1528,1541,INV-4723
+2025-11-28,Coolant,OUT,workshop,1,1541,1540,CH-1346
+2025-11-28,Air Filter,OUT,maintenance,3,1945,1942,CH-7553
+2025-11-28,Fuel Pump,OUT,maintenance,3,1440,1437,CH-5517
+2025-11-29,Oil Filter,OUT,workshop,4,1013,1009,CH-4971
+2025-11-29,Battery,OUT,complaint,7,1746,1739,CH-3292
+2025-11-29,Coolant,OUT,sale,8,1540,1532,CH-2436
+2025-11-29,Air Filter,OUT,complaint,8,1942,1934,CH-9103
+2025-11-29,Fuel Pump,OUT,complaint,13,1437,1424,CH-9782
+2025-11-30,Oil Filter,OUT,workshop,13,1009,996,CH-1686
+2025-11-30,Battery,OUT,maintenance,13,1739,1726,CH-3968
+2025-11-30,Coolant,IN,purchase,43,1532,1575,INV-6853
+2025-11-30,Air Filter,IN,purchase,38,1934,1972,INV-9882
+2025-11-30,Air Filter,OUT,complaint,8,1972,1964,CH-9550
+2025-11-30,Fuel Pump,IN,purchase,12,1424,1436,INV-5274
+2025-12-01,Oil Filter,OUT,maintenance,14,996,982,CH-9403
+2025-12-01,Battery,OUT,maintenance,1,1726,1725,CH-9013
+2025-12-01,Air Filter,OUT,workshop,12,1964,1952,CH-1537
+2025-12-01,Fuel Pump,OUT,complaint,4,1436,1432,CH-7238
+2025-12-02,Battery,OUT,complaint,5,1725,1720,CH-9051
+2025-12-02,Coolant,OUT,maintenance,15,1575,1560,CH-3188
+2025-12-02,Air Filter,IN,purchase,39,1952,1991,INV-9240
+2025-12-02,Air Filter,OUT,maintenance,10,1991,1981,CH-2741
+2025-12-02,Fuel Pump,IN,purchase,50,1432,1482,INV-8966
+2025-12-02,Fuel Pump,OUT,workshop,9,1482,1473,CH-7744
+2025-12-03,Oil Filter,IN,purchase,30,982,1012,INV-2172
+2025-12-03,Oil Filter,OUT,sale,15,1012,997,CH-1867
+2025-12-03,Coolant,OUT,complaint,9,1560,1551,CH-6299
+2025-12-03,Fuel Pump,IN,purchase,26,1473,1499,INV-3743
+2025-12-04,Battery,OUT,sale,2,1720,1718,CH-8677
+2025-12-04,Coolant,IN,purchase,32,1551,1583,INV-3546
+2025-12-04,Coolant,OUT,workshop,6,1583,1577,CH-8418
+2025-12-04,Air Filter,OUT,sale,5,1981,1976,CH-3504
+2025-12-04,Fuel Pump,OUT,workshop,11,1499,1488,CH-9591
+2025-12-05,Oil Filter,IN,purchase,41,997,1038,INV-7816
+2025-12-05,Battery,IN,purchase,23,1718,1741,INV-6951
+2025-12-05,Coolant,OUT,workshop,12,1577,1565,CH-4342
+2025-12-05,Fuel Pump,OUT,workshop,15,1488,1473,CH-8506
+2025-12-06,Battery,IN,purchase,41,1741,1782,INV-5020
+2025-12-06,Battery,OUT,workshop,14,1782,1768,CH-8469
+2025-12-06,Coolant,IN,purchase,48,1565,1613,INV-2494
+2025-12-06,Coolant,OUT,complaint,11,1613,1602,CH-5756
+2025-12-06,Air Filter,IN,purchase,37,1976,2013,INV-9320
+2025-12-06,Fuel Pump,OUT,maintenance,11,1473,1462,CH-6415
+2025-12-07,Oil Filter,OUT,sale,5,1038,1033,CH-3472
+2025-12-07,Battery,IN,purchase,35,1768,1803,INV-4622
+2025-12-07,Battery,OUT,complaint,2,1803,1801,CH-3669
+2025-12-07,Coolant,IN,purchase,37,1602,1639,INV-4962
+2025-12-07,Coolant,OUT,complaint,6,1639,1633,CH-2927
+2025-12-07,Air Filter,IN,purchase,44,2013,2057,INV-5282
+2025-12-07,Air Filter,OUT,complaint,13,2057,2044,CH-5914
+2025-12-07,Fuel Pump,OUT,maintenance,4,1462,1458,CH-9007
+2025-12-08,Battery,IN,purchase,11,1801,1812,INV-6936
+2025-12-08,Fuel Pump,OUT,sale,14,1458,1444,CH-4038
+2025-12-09,Coolant,IN,purchase,36,1633,1669,INV-9343
+2025-12-09,Coolant,OUT,maintenance,13,1669,1656,CH-4096
+2025-12-09,Fuel Pump,IN,purchase,16,1444,1460,INV-5113
+2025-12-09,Fuel Pump,OUT,complaint,7,1460,1453,CH-9269
+2025-12-10,Oil Filter,IN,purchase,29,1033,1062,INV-1593
+2025-12-10,Oil Filter,OUT,complaint,3,1062,1059,CH-6168
+2025-12-10,Coolant,OUT,sale,10,1656,1646,CH-7015
+2025-12-10,Air Filter,IN,purchase,42,2044,2086,INV-4616
+2025-12-10,Fuel Pump,OUT,sale,3,1453,1450,CH-9028
+2025-12-11,Oil Filter,OUT,maintenance,15,1059,1044,CH-6342
+2025-12-11,Battery,IN,purchase,33,1812,1845,INV-3141
+2025-12-11,Battery,OUT,complaint,2,1845,1843,CH-8633
+2025-12-11,Coolant,IN,purchase,20,1646,1666,INV-5123
+2025-12-11,Coolant,OUT,complaint,1,1666,1665,CH-8703
+2025-12-11,Air Filter,OUT,complaint,10,2086,2076,CH-5497
+2025-12-11,Fuel Pump,OUT,sale,1,1450,1449,CH-4948
+2025-12-12,Oil Filter,OUT,workshop,8,1044,1036,CH-8817
+2025-12-12,Coolant,OUT,workshop,15,1665,1650,CH-7605
+2025-12-12,Air Filter,OUT,sale,1,2076,2075,CH-8465
+2025-12-12,Fuel Pump,IN,purchase,40,1449,1489,INV-8963
+2025-12-13,Oil Filter,OUT,workshop,7,1036,1029,CH-1430
+2025-12-13,Battery,IN,purchase,25,1843,1868,INV-5417
+2025-12-13,Battery,OUT,sale,8,1868,1860,CH-6022
+2025-12-13,Coolant,OUT,workshop,12,1650,1638,CH-8649
+2025-12-13,Air Filter,OUT,workshop,8,2075,2067,CH-4732
+2025-12-13,Fuel Pump,OUT,maintenance,9,1489,1480,CH-3816
+2025-12-14,Oil Filter,OUT,sale,15,1029,1014,CH-9545
+2025-12-14,Battery,OUT,sale,15,1860,1845,CH-3675
+2025-12-14,Coolant,IN,purchase,28,1638,1666,INV-2882
+2025-12-14,Coolant,OUT,workshop,5,1666,1661,CH-3427
+2025-12-14,Air Filter,IN,purchase,30,2067,2097,INV-9939
+2025-12-14,Air Filter,OUT,workshop,14,2097,2083,CH-9620
+2025-12-14,Fuel Pump,OUT,complaint,2,1480,1478,CH-8959
+2025-12-15,Oil Filter,OUT,complaint,11,1014,1003,CH-8738
+2025-12-15,Battery,OUT,sale,11,1845,1834,CH-3969
+2025-12-15,Air Filter,OUT,complaint,1,2083,2082,CH-8361
+2025-12-15,Fuel Pump,OUT,complaint,12,1478,1466,CH-6433
+2025-12-16,Oil Filter,OUT,complaint,6,1003,997,CH-9707
+2025-12-16,Battery,OUT,workshop,10,1834,1824,CH-5580
+2025-12-16,Coolant,OUT,workshop,2,1661,1659,CH-8107
+2025-12-16,Air Filter,OUT,workshop,10,2082,2072,CH-8000
+2025-12-16,Fuel Pump,IN,purchase,21,1466,1487,INV-3903
+2025-12-17,Battery,OUT,workshop,10,1824,1814,CH-5565
+2025-12-17,Coolant,OUT,maintenance,7,1659,1652,CH-2315
+2025-12-17,Air Filter,OUT,workshop,3,2072,2069,CH-5168
+2025-12-17,Fuel Pump,OUT,maintenance,10,1487,1477,CH-2490
+2025-12-18,Oil Filter,OUT,complaint,7,997,990,CH-2706
+2025-12-18,Battery,IN,purchase,20,1814,1834,INV-9614
+2025-12-18,Battery,OUT,complaint,14,1834,1820,CH-1081
+2025-12-18,Coolant,IN,purchase,31,1652,1683,INV-4246
+2025-12-18,Coolant,OUT,complaint,7,1683,1676,CH-3686
+2025-12-18,Air Filter,OUT,sale,2,2069,2067,CH-3380
+2025-12-18,Fuel Pump,OUT,maintenance,13,1477,1464,CH-1295
+2025-12-19,Oil Filter,IN,purchase,28,990,1018,INV-2736
+2025-12-19,Battery,OUT,workshop,12,1820,1808,CH-1163
+2025-12-19,Coolant,OUT,maintenance,6,1676,1670,CH-5161
+2025-12-19,Air Filter,IN,purchase,32,2067,2099,INV-1668
+2025-12-19,Air Filter,OUT,complaint,6,2099,2093,CH-9584
+2025-12-19,Fuel Pump,IN,purchase,15,1464,1479,INV-7509
+2025-12-19,Fuel Pump,OUT,workshop,2,1479,1477,CH-8568
+2025-12-20,Oil Filter,OUT,workshop,2,1018,1016,CH-2158
+2025-12-20,Battery,IN,purchase,18,1808,1826,INV-6677
+2025-12-20,Battery,OUT,workshop,9,1826,1817,CH-1748
+2025-12-20,Air Filter,OUT,workshop,12,2093,2081,CH-9636
+2025-12-20,Fuel Pump,OUT,complaint,8,1477,1469,CH-4042
+2025-12-21,Oil Filter,OUT,sale,1,1016,1015,CH-2838
+2025-12-21,Battery,IN,purchase,38,1817,1855,INV-1184
+2025-12-21,Coolant,OUT,maintenance,7,1670,1663,CH-4214
+2025-12-21,Fuel Pump,OUT,complaint,10,1469,1459,CH-6451
+2025-12-22,Oil Filter,OUT,maintenance,13,1015,1002,CH-6220
+2025-12-22,Coolant,OUT,complaint,13,1663,1650,CH-8005
+2025-12-22,Air Filter,IN,purchase,28,2081,2109,INV-9320
+2025-12-23,Oil Filter,IN,purchase,50,1002,1052,INV-2719
+2025-12-23,Oil Filter,OUT,sale,12,1052,1040,CH-4835
+2025-12-23,Battery,IN,purchase,17,1855,1872,INV-1059
+2025-12-23,Battery,OUT,sale,1,1872,1871,CH-1172
+2025-12-23,Coolant,OUT,workshop,6,1650,1644,CH-4734
+2025-12-23,Air Filter,IN,purchase,31,2109,2140,INV-2951
+2025-12-23,Air Filter,OUT,workshop,7,2140,2133,CH-3683
+2025-12-24,Oil Filter,IN,purchase,28,1040,1068,INV-9515
+2025-12-24,Oil Filter,OUT,complaint,3,1068,1065,CH-1543
+2025-12-24,Coolant,OUT,maintenance,8,1644,1636,CH-4609
+2025-12-24,Air Filter,OUT,workshop,12,2133,2121,CH-8413
+2025-12-25,Oil Filter,IN,purchase,29,1065,1094,INV-3034
+2025-12-25,Battery,IN,purchase,10,1871,1881,INV-8495
+2025-12-25,Battery,OUT,maintenance,2,1881,1879,CH-2011
+2025-12-25,Coolant,IN,purchase,31,1636,1667,INV-6261
+2025-12-25,Coolant,OUT,workshop,14,1667,1653,CH-1300
+2025-12-25,Air Filter,OUT,maintenance,4,2121,2117,CH-6862
+2025-12-26,Coolant,OUT,workshop,7,1653,1646,CH-8220
+2025-12-26,Fuel Pump,IN,purchase,28,1459,1487,INV-4780
+2025-12-27,Oil Filter,OUT,complaint,8,1094,1086,CH-7823
+2025-12-27,Battery,OUT,maintenance,13,1879,1866,CH-2910
+2025-12-27,Coolant,OUT,maintenance,4,1646,1642,CH-2303
+2025-12-27,Air Filter,IN,purchase,21,2117,2138,INV-7961
+2025-12-27,Air Filter,OUT,sale,11,2138,2127,CH-8160
+2025-12-27,Fuel Pump,OUT,workshop,10,1487,1477,CH-6810
+2025-12-28,Oil Filter,OUT,workshop,7,1086,1079,CH-9701
+2025-12-28,Battery,OUT,complaint,3,1866,1863,CH-8728
+2025-12-28,Coolant,OUT,workshop,13,1642,1629,CH-7018
+2025-12-28,Air Filter,OUT,maintenance,1,2127,2126,CH-2976
+2025-12-28,Fuel Pump,IN,purchase,12,1477,1489,INV-3256
+2025-12-28,Fuel Pump,OUT,maintenance,13,1489,1476,CH-3706
+2025-12-29,Oil Filter,OUT,complaint,15,1079,1064,CH-6813
+2025-12-29,Battery,IN,purchase,35,1863,1898,INV-4174
+2025-12-29,Battery,OUT,sale,4,1898,1894,CH-5105
+2025-12-29,Coolant,IN,purchase,41,1629,1670,INV-9992
+2025-12-29,Fuel Pump,IN,purchase,26,1476,1502,INV-4065
+2025-12-29,Fuel Pump,OUT,workshop,15,1502,1487,CH-8102
+2025-12-30,Oil Filter,OUT,maintenance,7,1064,1057,CH-3752
+2025-12-30,Battery,OUT,sale,12,1894,1882,CH-7716
+2025-12-30,Coolant,OUT,complaint,2,1670,1668,CH-7342
+2025-12-30,Air Filter,IN,purchase,20,2126,2146,INV-1605
+2025-12-30,Air Filter,OUT,complaint,12,2146,2134,CH-3963
+2025-12-30,Fuel Pump,IN,purchase,50,1487,1537,INV-4911
+2025-12-30,Fuel Pump,OUT,workshop,9,1537,1528,CH-7711
+2025-12-31,Oil Filter,IN,purchase,47,1057,1104,INV-5371
+2025-12-31,Oil Filter,OUT,maintenance,15,1104,1089,CH-4510
+2025-12-31,Battery,IN,purchase,15,1882,1897,INV-9928
+2025-12-31,Battery,OUT,sale,15,1897,1882,CH-8741
+2025-12-31,Coolant,IN,purchase,44,1668,1712,INV-6512
+2025-12-31,Coolant,OUT,complaint,3,1712,1709,CH-2751
+2025-12-31,Air Filter,OUT,maintenance,9,2134,2125,CH-9990
+2025-12-31,Fuel Pump,OUT,maintenance,15,1528,1513,CH-2289
